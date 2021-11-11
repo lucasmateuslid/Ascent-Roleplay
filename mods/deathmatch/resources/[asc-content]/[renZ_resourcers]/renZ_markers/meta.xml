@@ -1,0 +1,28 @@
+<meta>
+	<oop>true</oop>
+	
+	<!-- Recursos -->
+	<script src="client.lua" type="client"/>
+	<script src="global.lua" type="shared"/>
+    <!-- Recursos -->
+
+	<!-- Imagens -->
+	<file src="assets/tipos/1.png"/>
+	<file src="assets/tipos/2.png"/>
+	<file src="assets/tipos/3.png"/>
+	<file src="assets/tipos/4.png"/>
+	<file src="assets/tipos/5.png"/>
+	<file src="assets/tipos/6.png"/>
+	<file src="assets/tipos/7.png"/>
+	<file src="assets/tipos/8.png"/>
+	<file src="assets/tipos/9.png"/>
+	<file src="assets/tipos/10.png"/>
+	<file src="assets/tipos/11.png"/>
+	<file src="assets/tipos/12.png"/>
+	<file src="assets/tipos/13.png"/>
+	<!-- Imagens -->
+	
+	<!-- Circulos -->
+	<file src="assets/circulos/1.png"/>
+	<!-- Circulos -->
+</meta>

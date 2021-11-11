@@ -1,0 +1,39 @@
+<meta>
+    <info author="Yammy_" name="Concessionária- Exclusive System" version="1.0.0" type="script" />
+    <!-- <script src="license.lua" type="server" /> -->
+
+    <!-- Exports -->
+
+    <export function="removeVehicleFromOwner" type="server" />
+
+    <!-- Scripts -->
+
+    <script src="gYammy.lua" type="shared" cache="false" />
+
+    <script src="cGaragem.lua" type="client" cache="false" />
+    <script src="sGaragem.lua" type="server" />
+
+    <script src="cYammy.lua" type="client" cache="false" />
+    <script src="sYammy.lua" type="server" />
+
+    <!-- Utils -->
+
+    <script src="files/UTILs/cUtils.lua" type="client" cache="false" />
+    <script src="files/UTILs/sUtils.lua" type="server" />
+
+    <!-- Imagens -->
+
+    <file src="files/IMGs/logo.png" />
+    <file src="files/IMGs/documento.png" />
+    <file src="files/IMGs/conceMenu.jpg" />
+    <file src="files/IMGs/conceSlot.png" />
+    <file src="files/IMGs/conceCarro.png" />
+    <file src="files/IMGs/conceGaragem.png" />
+
+    <!-- Fonts -->
+
+    <file src="files/FONTs/Roboto-Bold.ttf" />
+    <file src="files/FONTs/Roboto-Medium.ttf" />
+    <file src="files/FONTs/Roboto-Regular.ttf" />
+    <file src="files/FONTs/Montserrat-Medium.ttf" />
+</meta>
