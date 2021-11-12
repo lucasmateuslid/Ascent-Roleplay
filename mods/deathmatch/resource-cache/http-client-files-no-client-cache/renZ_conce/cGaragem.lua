@@ -1,3 +1,15 @@
+--[[
+
+     ██╗   ██╗ █████╗ ███╗   ███╗███╗   ███╗██╗   ██╗     
+     ╚██╗ ██╔╝██╔══██╗████╗ ████║████╗ ████║╚██╗ ██╔╝     
+      ╚████╔╝ ███████║██╔████╔██║██╔████╔██║ ╚████╔╝      
+       ╚██╔╝  ██╔══██║██║╚██╔╝██║██║╚██╔╝██║  ╚██╔╝       
+        ██║   ██║  ██║██║ ╚═╝ ██║██║ ╚═╝ ██║   ██║███████╗
+        ╚═╝   ╚═╝  ╚═╝╚═╝     ╚═╝╚═╝     ╚═╝   ╚═╝╚══════╝
+                                                     
+                  » CopyRight © 2020
+            » Script feito por » YammyScR#9999                                                                            
+]]--
 
 local screenW, screenH = guiGetScreenSize()
 local x, y = (screenW/1366), (screenH/768)
@@ -57,7 +69,7 @@ function puxarVehG(dados)
                         if dados[i].m ~= slot[1].veh and dados[i].m ~= slot[2].veh and dados[i].m ~= slot[3].veh and dados[i].m ~= slot[4].veh and dados[i].m ~= slot[5].veh and dados[i].m ~= slot[6].veh then
                             slot[3].p = 1
                             slot[3].veh = dados[i].m
-                            slot[3].state = "ocupado"
+                            slot[3].state = "ocupado"                                  
                             slot[3].nome = dados[i].n
                         end
 
@@ -65,7 +77,7 @@ function puxarVehG(dados)
                         if dados[i].m ~= slot[1].veh and dados[i].m ~= slot[2].veh and dados[i].m ~= slot[3].veh and dados[i].m ~= slot[4].veh and dados[i].m ~= slot[5].veh and dados[i].m ~= slot[6].veh then
                             slot[4].p = 2
                             slot[4].veh = dados[i].m
-                            slot[4].state = "ocupado"
+                            slot[4].state = "ocupado"                          
                             slot[4].nome = dados[i].n
                         end
 
@@ -73,7 +85,7 @@ function puxarVehG(dados)
                         if dados[i].m ~= slot[1].veh and dados[i].m ~= slot[2].veh and dados[i].m ~= slot[3].veh and dados[i].m ~= slot[4].veh and dados[i].m ~= slot[5].veh and dados[i].m ~= slot[6].veh then
                             slot[5].p = 2
                             slot[5].veh = dados[i].m
-                            slot[5].state = "ocupado"
+                            slot[5].state = "ocupado"                               
                             slot[5].nome = dados[i].n
                         end
 
@@ -81,7 +93,7 @@ function puxarVehG(dados)
                         if dados[i].m ~= slot[1].veh and dados[i].m ~= slot[2].veh and dados[i].m ~= slot[3].veh and dados[i].m ~= slot[4].veh and dados[i].m ~= slot[5].veh and dados[i].m ~= slot[6].veh then
                             slot[6].p = 2
                             slot[6].veh = dados[i].m
-                            slot[6].state = "ocupado"
+                            slot[6].state = "ocupado"   
                             slot[6].nome = dados[i].n
                         end
                     end
@@ -105,7 +117,7 @@ function dxGaragem()
                         dxDrawText("RETIRAR", x * 776, y * 189, x * 873, y * 216, (isCursorOnElement(x * 775, y * 191, x * 96, y * 24) and tocolor(0, 173, 255, 255) or tocolor(255, 255, 255, 255)), x * 1.00, fontMedium2, "center", "center", false, false, false, false, false)
                     end
                 end
-
+            
                 if slot[2].state == "ocupado" and paginaN == slot[2].p then
                     if slot[2]["veh"] == v["model"] then
                         dxDrawImage(x * slot[2].x, y * slot[2].y, x * slot[2].w, y * slot[2].h, "files/IMGs/conceSlot.png", 0, 0, 0, tocolor(255, 255, 255, 255), false)
@@ -129,7 +141,7 @@ function dxGaragem()
                         dxDrawText("RETIRAR", x * 776, y * 189, x * 873, y * 216, (isCursorOnElement(x * 775, y * 191, x * 96, y * 24) and tocolor(0, 173, 255, 255) or tocolor(255, 255, 255, 255)), x * 1.00, fontMedium2, "center", "center", false, false, false, false, false)
                     end
                 end
-
+                        
                 if slot[5].state == "ocupado" and paginaN == slot[5].p then
                     if slot[5]["veh"] == v["model"] then
                         dxDrawImage(x * slot[5].x, y * slot[5].y, x * slot[5].w, y * slot[5].h, "files/IMGs/conceSlot.png", 0, 0, 0, tocolor(255, 255, 255, 255), false)
@@ -137,7 +149,7 @@ function dxGaragem()
                         dxDrawText("RETIRAR", x * 776, y * 325, x * 873, y * 353, (isCursorOnElement(x * 775, y * 323, x * 96, y * 24) and tocolor(0, 173, 255, 255) or tocolor(255, 255, 255, 255)), x * 1.00, fontMedium2, "center", "center", false, false, false, false, false)
                     end
                 end
-
+            
                 if slot[6].state == "ocupado" and paginaN == slot[6].p then
                     if slot[6]["veh"] == v["model"] then
                         dxDrawImage(x * slot[6].x, y * slot[6].y, x * slot[6].w, y * slot[6].h, "files/IMGs/conceSlot.png", 0, 0, 0, tocolor(255, 255, 255, 255), false)
@@ -166,7 +178,7 @@ function dxDoc()
                     else
                         dxDrawText("Ruim", x * 715, y * 418, x * 901, y * 457, tocolor(0, 0, 0, 255), x * 1.00, fontMedium, "center", "center", false, false, false, false, false)
                     end
-
+                    
                     dxDrawText("N/A", x * 502, y * 418, x * 705, y * 457, tocolor(0, 0, 0, 255), x * 1.00, fontMedium, "center", "center", false, false, false, false, false)
                 end
             end
@@ -191,7 +203,7 @@ function dxControllerG()
         painelG = true
         paginaN = 1
 
-    else
+    else 
         removeEventHandler("onClientRender", root, dxGaragem)
         setElementFrozen(localPlayer, false)
         showCursor(false)
@@ -200,7 +212,7 @@ function dxControllerG()
     end
 end
 
-addCommandHandler("doc",
+addCommandHandler("doc", 
     function()
         if isPedInVehicle(localPlayer) then
             if painelD == false then
@@ -237,7 +249,7 @@ function dxClickG(_, state)
                 end
 
             elseif isCursorOnElement(x * 775, y * 191, x * 96, y * 24) then
-
+                
                 if slot[1].state == "ocupado" and paginaN == slot[1].p then
                     local model = slot[1].veh
                     triggerServerEvent("Yammy.removeVeh", localPlayer, localPlayer, model)
@@ -304,7 +316,7 @@ function dxClickG(_, state)
                         slot[6].veh = 0
                     end
                     dxControllerG()
-
+                    
                 elseif slot[4].state == "ocupado" and paginaN == slot[4].p then
                     local model = slot[4].veh
                     triggerServerEvent("Yammy.removeVeh", localPlayer, localPlayer, model)
@@ -314,7 +326,7 @@ function dxClickG(_, state)
                         slot[4].nome = slot[5].nome
                         slot[4].state = "ocupado"
                         slot[4].veh = slot[5].veh
-
+                        
                         slot[5].state = "desocupado"
                         slot[5].nome = ""
                         slot[5].veh = 0
@@ -331,7 +343,7 @@ function dxClickG(_, state)
                     end
                     dxControllerG()
                 end
-
+                
             elseif isCursorOnElement(x * 775, y * 323, x * 96, y * 24) then
                 if slot[2].state == "ocupado" and paginaN == slot[2].p then
                     local model = slot[2].veh
@@ -389,13 +401,13 @@ function dxClickG(_, state)
                     local model = slot[5].veh
                     triggerServerEvent("Yammy.changeEventG", localPlayer, localPlayer)
                     triggerServerEvent("Yammy.removeVeh", localPlayer, localPlayer, model)
-
+                    
                     if slot[5].state == "ocupado" then
                         slot[5].state = "desocupado"
                         slot[5].nome = ""
                         slot[5].veh = 0
                     end
-
+                    
                     if slot[6].state == "ocupado" then
                         slot[5].nome = slot[6].nome
                         slot[5].state = "ocupado"
@@ -407,13 +419,13 @@ function dxClickG(_, state)
                     end
                     dxControllerG()
                 end
-
+                
             elseif isCursorOnElement(x * 775, y * 460, x * 96, y * 24) then
                 if slot[3].state == "ocupado" and paginaN == slot[3].p then
                     local model = slot[3].veh
                     triggerServerEvent("Yammy.removeVeh", localPlayer, localPlayer, model)
                     triggerServerEvent("Yammy.changeEventG", localPlayer, localPlayer)
-
+                    
                     if slot[3].state == "ocupado" then
                         slot[3].state = "desocupado"
                         slot[3].nome = ""
@@ -480,7 +492,7 @@ function wheelPage(button, press)
     end
 end
 
-bindKey(Config["BIND"], "down",
+bindKey(Config["BIND"], "down", 
     function()
         triggerServerEvent("Yammy.bindLock", localPlayer, localPlayer)
     end

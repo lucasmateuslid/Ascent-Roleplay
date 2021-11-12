@@ -1,0 +1,7 @@
+<meta>
+	<script src="c_droga.lua" type="client" cache ="false" />
+	<script src="g_droga.lua" type="shared" />
+	<script src="s_droga.lua" type="server" />
+	<file src="fabricadroga.png" />
+	<file src="lojasemente.png" />
+</meta>

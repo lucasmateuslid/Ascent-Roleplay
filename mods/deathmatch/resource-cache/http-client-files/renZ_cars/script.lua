@@ -1,0 +1,25 @@
+addEventHandler('onClientResourceStart',resourceRoot,function ()
+-- Corolla - 596
+txd = engineLoadTXD( 'renZ_Corolla.txd' )
+engineImportTXD( txd, 596)
+dff = engineLoadDFF('renZ_Corolla.dff', 596)
+engineReplaceModel( dff, 596)
+end)
+-- Cayenne - 598
+txd = engineLoadTXD( 'renZ_cayenne.txd' )
+engineImportTXD( txd, 598)
+dff = engineLoadDFF('renZ_cayenne.dff', 598)
+engineReplaceModel( dff, 598)
+end)
+-- Hilux - 490
+txd = engineLoadTXD( 'renZ_Hilux.txd' )
+engineImportTXD( txd, 490)
+dff = engineLoadDFF('renZ_Hilux.dff', 490)
+engineReplaceModel( dff, 490)
+end)
+-- Trail - 597
+txd = engineLoadTXD( 'renZ_Trail.txd' )
+engineImportTXD( txd, 597)
+dff = engineLoadDFF('renZ_Trail.dff', 597)
+engineReplaceModel( dff, 597)
+end)

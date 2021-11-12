@@ -1,0 +1,8 @@
+<meta>
+	<file src="colete.png" />
+	<file src="iventario.png" />
+	<file src="droga.png" />
+	<script src="c_iventario.lua" type="client" cache ="false"/>
+	<script src="g_iventario.lua" type="shared" />
+	<script src="s_iventario.lua" type="server" />
+</meta>

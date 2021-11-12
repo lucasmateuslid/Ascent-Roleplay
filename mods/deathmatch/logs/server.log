@@ -11,3 +11,847 @@
 = Voice Chat       : Disabled
 = Bandwidth saving : Medium
 ==================================================================
+[2021-11-11 00:50:55] File 'settings.xml' not present, creating new node.
+[2021-11-11 00:51:12] Resources: 195 loaded, 0 failed
+[2021-11-11 00:51:12] Starting resources...
+[2021-11-11 00:51:12] Admin access list successfully updated 
+[2021-11-11 00:51:12] INFO: Admin added 538 missing rights
+[2021-11-11 00:51:12] Server minclientversion is now 1.5.6-9.16361
+[2021-11-11 00:51:14] Server minclientversion is now 1.5.6-9.16362
+[2021-11-11 00:51:14] Gamemode 'play' started.
+[2021-11-11 00:51:14] Querying MTA master server... success! (Auto detected IP:187.19.246.26)
+[2021-11-11 00:51:14] Authorized serial account protection is enabled for the ACL group(s): `Admin`  See http://mtasa.com/authserial
+[2021-11-11 00:51:14] WARNING: <owner_email_address> not set
+[2021-11-11 00:51:14] Server started and is ready to accept connections!
+[2021-11-11 00:51:14] To stop the server, type 'shutdown' or press Ctrl-C
+[2021-11-11 00:51:14] Type 'help' for a list of commands.
+[2021-11-11 00:52:50] Server minclientversion is now 1.5.8-9.20927.0
+[2021-11-11 00:52:50] CONNECT: EB|09-B|1SGT.Renan connected (IP: 192.168.1.2  Serial: 57AC3496D00DC498B3DAF40CF91806F3  Version: 1.5.9-9.21024.0)
+[2021-11-11 00:52:50] JOIN: EB|09-B|1SGT.Renan joined the game (IP: 192.168.1.2)
+[2021-11-11 00:53:03] ACCOUNTS: EB|09-B|1SGT.Renan registered account 'Lucas' (IP: 192.168.1.2  Serial: 57AC3496D00DC498B3DAF40CF91806F3)
+[2021-11-11 00:53:06] LOGIN: (Everyone, Console) EB|09-B|1SGT.Renan successfully logged in as 'Lucas' (IP: 192.168.1.2  Serial: 57AC3496D00DC498B3DAF40CF91806F3)
+[2021-11-11 00:53:13] Starting renZ_conce
+[2021-11-11 00:53:13] startResource: Resource 'renZ_conce' started
+[2021-11-11 00:53:13] ADMIN: Resource 'renZ_conce' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 00:53:14] Starting renZ_markers
+[2021-11-11 00:53:14] startResource: Resource 'renZ_markers' started
+[2021-11-11 00:53:14] ADMIN: Resource 'renZ_markers' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 00:54:02] ADMIN: Resource 'renZ_conce' stopped by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 00:54:02] Stopping renZ_conce
+[2021-11-11 00:54:06] Starting renZ_conce
+[2021-11-11 00:54:06] startResource: Resource 'renZ_conce' started
+[2021-11-11 00:54:06] ADMIN: Resource 'renZ_conce' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 00:54:11] ADMIN: Resource 'renZ_conce' stopped by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 00:54:11] Stopping renZ_conce
+[2021-11-11 00:54:15] Starting renZ_conce
+[2021-11-11 00:54:15] startResource: Resource 'renZ_conce' started
+[2021-11-11 00:54:15] ADMIN: Resource 'renZ_conce' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 00:54:19] ERROR: [asc-content]\[renZ_resourcers]\renZ_conce\files\UTILs\sUtils.lua:15: exports: Call to non-running server resource (YM_DxMessages) [string "?"]
+[2021-11-11 00:54:25] ERROR: [asc-content]\[renZ_resourcers]\renZ_conce\files\UTILs\sUtils.lua:15: exports: Call to non-running server resource (YM_DxMessages) [string "?"]
+[2021-11-11 00:54:28] ERROR: [asc-content]\[renZ_resourcers]\renZ_conce\files\UTILs\sUtils.lua:15: exports: Call to non-running server resource (YM_DxMessages) [string "?"]
+[2021-11-11 00:54:41] ERROR: [asc-content]\[renZ_resourcers]\renZ_conce\files\UTILs\sUtils.lua:15: exports: Call to non-running server resource (YM_DxMessages) [string "?"]
+[2021-11-11 01:00:43] New resource 'Conceyammy' loaded
+[2021-11-11 01:00:43] Resources: 196 loaded, 0 failed
+[2021-11-11 01:00:56] ADMIN: Resource 'renZ_conce' stopped by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 01:00:56] Stopping renZ_conce
+[2021-11-11 01:00:57] Starting Conceyammy
+[2021-11-11 01:00:57] startResource: Resource 'Conceyammy' started
+[2021-11-11 01:00:57] ADMIN: Resource 'Conceyammy' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 01:02:37] New resource 'renZ_Commands' loaded
+[2021-11-11 01:02:37] New resource 'renZ_MessageAdmin' loaded
+[2021-11-11 01:02:37] New resource 'renZ_pro' loaded
+[2021-11-11 01:02:37] Resources: 199 loaded, 0 failed
+[2021-11-11 01:02:50] WARNING: renZ_Commands/server_S.lua(Line 187) [Server] setVehicleTurnVelocity is deprecated and may not work in future versions. Please replace with setElementAngularVelocity.
+[2021-11-11 01:02:50] Some files in 'renZ_Commands' use deprecated functions.
+[2021-11-11 01:02:50] Use the 'upgrade' command to perform a basic upgrade of resources.
+[2021-11-11 01:02:50] Starting renZ_Commands
+[2021-11-11 01:02:50] startResource: Resource 'renZ_Commands' started
+[2021-11-11 01:02:50] ADMIN: Resource 'renZ_Commands' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 01:02:52] Starting renZ_pro
+[2021-11-11 01:02:52] startResource: Resource 'renZ_pro' started
+[2021-11-11 01:02:52] ADMIN: Resource 'renZ_pro' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 01:02:53] Starting renZ_MessageAdmin
+[2021-11-11 01:02:53] startResource: Resource 'renZ_MessageAdmin' started
+[2021-11-11 01:02:53] ADMIN: Resource 'renZ_MessageAdmin' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 01:03:01] ACL: admin: Object 'user.Lucas' added to group 'Admin'
+[2021-11-11 01:03:01] ACL: EB|09-B|1SGT.Renan[Lucas] [57AC3496D00DC498B3DAF40CF91806F3] [192.168.1.2] added user.Lucas to ACL Group Admin
+[2021-11-11 01:03:19] ACL: admin: Group 'staff' created
+[2021-11-11 01:03:19] ACL: EB|09-B|1SGT.Renan[Lucas] [57AC3496D00DC498B3DAF40CF91806F3] [192.168.1.2] created Group staff
+[2021-11-11 01:03:26] ACL: admin: Object 'user.Lucas' added to group 'staff'
+[2021-11-11 01:03:26] ACL: EB|09-B|1SGT.Renan[Lucas] [57AC3496D00DC498B3DAF40CF91806F3] [192.168.1.2] added user.Lucas to ACL Group staff
+[2021-11-11 01:03:34] WARNING: renZ_Commands\server_S.lua:59: Bad argument @ 'isObjectInACLGroup' [Expected acl-group at argument 2, got boolean]
+[2021-11-11 01:03:40] WARNING: renZ_Commands\server_S.lua:59: Bad argument @ 'isObjectInACLGroup' [Expected acl-group at argument 2, got boolean]  [DUP x4]
+[2021-11-11 01:03:52] ACL: admin: Group 'staff' deleted
+[2021-11-11 01:03:52] ACL: EB|09-B|1SGT.Renan[Lucas] [57AC3496D00DC498B3DAF40CF91806F3] [192.168.1.2] destroyed Group staff
+[2021-11-11 01:03:57] ACL: admin: Group 'Staff' created
+[2021-11-11 01:03:57] ACL: EB|09-B|1SGT.Renan[Lucas] [57AC3496D00DC498B3DAF40CF91806F3] [192.168.1.2] created Group Staff
+[2021-11-11 01:04:03] ACL: admin: Object 'user.Lucas' added to group 'Staff'
+[2021-11-11 01:04:03] ACL: EB|09-B|1SGT.Renan[Lucas] [57AC3496D00DC498B3DAF40CF91806F3] [192.168.1.2] added user.Lucas to ACL Group Staff
+[2021-11-11 01:04:45] ERROR: [asc-content]\[renZ_resourcers]\Conceyammy\files\UTILs\sUtils.lua:15: exports: Call to non-running server resource (YM_DxMessages) [string "?"]
+[2021-11-11 01:23:16] New resource 'renZ_GetPosition' loaded
+[2021-11-11 01:23:16] Resources: 200 loaded, 0 failed
+[2021-11-11 01:23:23] Starting renZ_GetPosition
+[2021-11-11 01:23:23] startResource: Resource 'renZ_GetPosition' started
+[2021-11-11 01:23:23] ADMIN: Resource 'renZ_GetPosition' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 01:26:56] ADMIN: Resource 'Conceyammy' stopped by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 01:26:56] Stopping Conceyammy
+[2021-11-11 01:26:58] Resource 'Conceyammy' changed, reloading and starting
+[2021-11-11 01:26:58] Starting Conceyammy
+[2021-11-11 01:26:58] startResource: Resource 'Conceyammy' started
+[2021-11-11 01:26:58] ADMIN: Resource 'Conceyammy' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 01:30:04] ADMIN: Resource 'Conceyammy' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 01:30:04] Stopping Conceyammy
+[2021-11-11 01:30:04] Resource 'Conceyammy' changed, reloading and starting
+[2021-11-11 01:30:04] Starting Conceyammy
+[2021-11-11 01:30:04] Conceyammy restarted successfully
+[2021-11-11 01:32:28] ADMIN: Resource 'Conceyammy' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 01:32:28] Stopping Conceyammy
+[2021-11-11 01:32:28] Resource 'Conceyammy' changed, reloading and starting
+[2021-11-11 01:32:28] Starting Conceyammy
+[2021-11-11 01:32:28] Conceyammy restarted successfully
+[2021-11-11 01:34:34] ADMIN: Resource 'Conceyammy' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 01:34:34] Stopping Conceyammy
+[2021-11-11 01:34:34] Resource 'Conceyammy' changed, reloading and starting
+[2021-11-11 01:34:34] Starting Conceyammy
+[2021-11-11 01:34:34] Conceyammy restarted successfully
+[2021-11-11 01:36:15] ADMIN: Resource 'Conceyammy' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 01:36:15] Stopping Conceyammy
+[2021-11-11 01:36:15] Resource 'Conceyammy' changed, reloading and starting
+[2021-11-11 01:36:15] Starting Conceyammy
+[2021-11-11 01:36:16] Conceyammy restarted successfully
+[2021-11-11 01:38:25] ADMIN: Resource 'Conceyammy' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 01:38:25] Stopping Conceyammy
+[2021-11-11 01:38:25] Resource 'Conceyammy' changed, reloading and starting
+[2021-11-11 01:38:25] Starting Conceyammy
+[2021-11-11 01:38:25] Conceyammy restarted successfully
+[2021-11-11 01:39:50] CHAT: EB|09-B|1SGT.Renan: #FFFF00Abordagem Militar Encoste na Parede #008000「 1° Batalhão de Ações de Comandos 」
+[2021-11-11 01:40:23] QUIT: EB|09-B|1SGT.Renan left the game [Quit]
+[2021-11-11 01:43:25] Server stopped!
+[2021-11-11 01:43:25] Stopping resources.............................
+[2021-11-11 01:43:27] Closing SQLite3 database
+==================================================================
+= Multi Theft Auto: San Andreas v1.5.9
+==================================================================
+= Server name      : Default MTA Server
+= Server IP address: auto
+= Server port      : 22003
+= 
+= Log file         : .. 1.5/Server/mods/deathmatch/logs/server.log
+= Maximum players  : 32
+= HTTP port        : 22005
+= Voice Chat       : Disabled
+= Bandwidth saving : Medium
+==================================================================
+[2021-11-11 12:28:12] Compacting accounts database 'internal.db' ...
+[2021-11-11 12:28:16] Resources: 200 loaded, 0 failed
+[2021-11-11 12:28:16] Compacting database 'registry.db' ...
+[2021-11-11 12:28:16] Starting resources...
+[2021-11-11 12:28:16] Server minclientversion is now 1.5.8-9.20927.0
+[2021-11-11 12:28:16] Gamemode 'play' started.
+[2021-11-11 12:28:16] Authorized serial account protection is enabled for the ACL group(s): `Admin`  See http://mtasa.com/authserial
+[2021-11-11 12:28:16] WARNING: <owner_email_address> not set
+[2021-11-11 12:28:16] Server started and is ready to accept connections!
+[2021-11-11 12:28:16] To stop the server, type 'shutdown' or press Ctrl-C
+[2021-11-11 12:28:16] Type 'help' for a list of commands.
+[2021-11-11 12:28:16] Querying MTA master server... success! (Auto detected IP:187.19.246.26)
+[2021-11-11 12:29:44] CONNECT: EB|09-B|1SGT.Renan connected (IP: 192.168.1.2  Serial: 57AC3496D00DC498B3DAF40CF91806F3  Version: 1.5.9-9.21024.0)
+[2021-11-11 12:29:45] JOIN: EB|09-B|1SGT.Renan joined the game (IP: 192.168.1.2)
+[2021-11-11 12:29:54] LOGIN: (Everyone, Admin, Console, Staff) EB|09-B|1SGT.Renan successfully logged in as 'Lucas' (IP: 192.168.1.2  Serial: 57AC3496D00DC498B3DAF40CF91806F3)
+[2021-11-11 12:30:00] Starting Conceyammy
+[2021-11-11 12:30:00] startResource: Resource 'Conceyammy' started
+[2021-11-11 12:30:00] ADMIN: Resource 'Conceyammy' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 12:30:27] WARNING: renZ_Commands/server_S.lua(Line 187) [Server] setVehicleTurnVelocity is deprecated and may not work in future versions. Please replace with setElementAngularVelocity before Tuesday.
+[2021-11-11 12:30:27] Some files in 'renZ_Commands' use deprecated functions.
+[2021-11-11 12:30:27] Use the 'upgrade' command to perform a basic upgrade of resources.
+[2021-11-11 12:30:27] Starting renZ_Commands
+[2021-11-11 12:30:27] startResource: Resource 'renZ_Commands' started
+[2021-11-11 12:30:27] ADMIN: Resource 'renZ_Commands' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 12:30:28] Starting renZ_MessageAdmin
+[2021-11-11 12:30:28] startResource: Resource 'renZ_MessageAdmin' started
+[2021-11-11 12:30:28] ADMIN: Resource 'renZ_MessageAdmin' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 12:30:30] Starting renZ_GetPosition
+[2021-11-11 12:30:30] startResource: Resource 'renZ_GetPosition' started
+[2021-11-11 12:30:30] ADMIN: Resource 'renZ_GetPosition' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 12:30:35] Starting renZ_pro
+[2021-11-11 12:30:35] startResource: Resource 'renZ_pro' started
+[2021-11-11 12:30:35] ADMIN: Resource 'renZ_pro' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 12:35:23] ADMIN: EB|09-B|1SGT.Renan has set EB|09-B|1SGT.Renan's money to 9999999
+[2021-11-11 12:40:08] ERROR: [asc-content]\[renZ_resourcers]\Conceyammy\files\UTILs\sUtils.lua:15: exports: Call to non-running server resource (YM_DxMessages) [string "?"]
+[2021-11-11 12:40:24] ERROR: [asc-content]\[renZ_resourcers]\Conceyammy\files\UTILs\sUtils.lua:15: exports: Call to non-running server resource (YM_DxMessages) [string "?"]
+[2021-11-11 12:40:48] ERROR: [asc-content]\[renZ_resourcers]\Conceyammy\files\UTILs\sUtils.lua:15: exports: Call to non-running server resource (YM_DxMessages) [string "?"]
+[2021-11-11 12:42:38] ERROR: [asc-content]\[renZ_resourcers]\Conceyammy\files\UTILs\sUtils.lua:15: exports: Call to non-running server resource (YM_DxMessages) [string "?"]
+[2021-11-11 12:43:06] ACL: admin: Object 'resource.Conceyammy' added to group 'Admin'
+[2021-11-11 12:43:06] ACL: EB|09-B|1SGT.Renan[Lucas] [57AC3496D00DC498B3DAF40CF91806F3] [192.168.1.2] added resource.Conceyammy to ACL Group Admin
+[2021-11-11 12:43:28] ERROR: [asc-content]\[renZ_resourcers]\Conceyammy\files\UTILs\sUtils.lua:15: exports: Call to non-running server resource (YM_DxMessages) [string "?"]
+[2021-11-11 12:43:59] ERROR: [asc-content]\[renZ_resourcers]\Conceyammy\files\UTILs\sUtils.lua:15: exports: Call to non-running server resource (YM_DxMessages) [string "?"]
+[2021-11-11 12:44:26] ERROR: [asc-content]\[renZ_resourcers]\Conceyammy\files\UTILs\sUtils.lua:15: exports: Call to non-running server resource (YM_DxMessages) [string "?"]
+[2021-11-11 12:47:50] ERROR: [asc-content]\[renZ_resourcers]\Conceyammy\files\UTILs\sUtils.lua:15: exports: Call to non-running server resource (YM_DxMessages) [string "?"]
+[2021-11-11 12:57:24] ERROR: [asc-content]\[renZ_resourcers]\Conceyammy\files\UTILs\sUtils.lua:15: exports: Call to non-running server resource (YM_DxMessages) [string "?"]
+[2021-11-11 12:58:30] ERROR: [asc-content]\[renZ_resourcers]\Conceyammy\files\UTILs\sUtils.lua:15: exports: Call to non-running server resource (YM_DxMessages) [string "?"]
+[2021-11-11 12:58:36] ERROR: [asc-content]\[renZ_resourcers]\Conceyammy\files\UTILs\sUtils.lua:15: exports: Call to non-running server resource (YM_DxMessages) [string "?"]
+[2021-11-11 12:58:56] QUIT: EB|09-B|1SGT.Renan left the game [Quit]
+[2021-11-11 12:59:00] Server stopped!
+[2021-11-11 12:59:00] Stopping resources............................
+[2021-11-11 12:59:00] Closing SQLite3 database
+==================================================================
+= Multi Theft Auto: San Andreas v1.5.9
+==================================================================
+= Server name      : Default MTA Server
+= Server IP address: auto
+= Server port      : 22003
+= 
+= Log file         : .. 1.5/Server/mods/deathmatch/logs/server.log
+= Maximum players  : 32
+= HTTP port        : 22005
+= Voice Chat       : Disabled
+= Bandwidth saving : Medium
+==================================================================
+[2021-11-11 16:45:00] Resources: 200 loaded, 0 failed
+[2021-11-11 16:45:01] Starting resources...
+[2021-11-11 16:45:01] Server minclientversion is now 1.5.8-9.20927.0
+[2021-11-11 16:45:01] Gamemode 'play' started.
+[2021-11-11 16:45:01] Authorized serial account protection is enabled for the ACL group(s): `Admin`  See http://mtasa.com/authserial
+[2021-11-11 16:45:01] WARNING: <owner_email_address> not set
+[2021-11-11 16:45:01] Server started and is ready to accept connections!
+[2021-11-11 16:45:01] To stop the server, type 'shutdown' or press Ctrl-C
+[2021-11-11 16:45:01] Type 'help' for a list of commands.
+[2021-11-11 16:45:01] Querying MTA master server... success! (Auto detected IP:187.19.246.26)
+[2021-11-11 16:45:26] CONNECT: EB|09-B|1SGT.Renan connected (IP: 192.168.1.2  Serial: 57AC3496D00DC498B3DAF40CF91806F3  Version: 1.5.9-9.21024.0)
+[2021-11-11 16:45:27] JOIN: EB|09-B|1SGT.Renan joined the game (IP: 192.168.1.2)
+[2021-11-11 16:45:45] LOGIN: (Everyone, Admin, Console, Staff) EB|09-B|1SGT.Renan successfully logged in as 'Lucas' (IP: 192.168.1.2  Serial: 57AC3496D00DC498B3DAF40CF91806F3)
+[2021-11-11 16:45:54] Starting sarp_ui
+[2021-11-11 16:45:54] startResource: Resource 'sarp_ui' started
+[2021-11-11 16:45:54] ADMIN: Resource 'sarp_ui' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:46:08] ADMIN: Resource 'sarp_ui' stopped by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:46:08] Stopping sarp_ui
+[2021-11-11 16:48:34] New resource 'cpu' loaded
+[2021-11-11 16:48:34] New resource 'sarp_3dview' loaded
+[2021-11-11 16:48:34] New resource 'sarp_accounts' loaded
+[2021-11-11 16:48:34] New resource 'sarp_achievements' loaded
+[2021-11-11 16:48:34] New resource 'sarp_admin' loaded
+[2021-11-11 16:48:34] New resource 'sarp_admin_old' loaded
+[2021-11-11 16:48:34] New resource 'sarp_alert' loaded
+[2021-11-11 16:48:34] New resource 'sarp_animation' loaded
+[2021-11-11 16:48:34] New resource 'sarp_anticheat' loaded
+[2021-11-11 16:48:35] New resource 'sarp_assets' loaded
+[2021-11-11 16:48:35] New resource 'sarp_bank' loaded
+[2021-11-11 16:48:35] New resource 'sarp_boneattach' loaded
+[2021-11-11 16:48:35] New resource 'sarp_cardoors' loaded
+[2021-11-11 16:48:35] New resource 'sarp_carshop' loaded
+[2021-11-11 16:48:35] New resource 'sarp_chat' loaded
+[2021-11-11 16:48:35] New resource 'sarp_compiler' loaded
+[2021-11-11 16:48:35] New resource 'sarp_controls' loaded
+[2021-11-11 16:48:35] New resource 'sarp_core' loaded
+[2021-11-11 16:48:35] New resource 'sarp_crosshair' loaded
+[2021-11-11 16:48:35] New resource 'sarp_damage' loaded
+[2021-11-11 16:48:36] New resource 'sarp_dashboard' loaded
+[2021-11-11 16:48:36] New resource 'sarp_database' loaded
+[2021-11-11 16:48:36] New resource 'sarp_death' loaded
+[2021-11-11 16:48:36] New resource 'sarp_dpg' loaded
+[2021-11-11 16:48:36] New resource 'sarp_fuel' loaded
+[2021-11-11 16:48:36] New resource 'sarp_garagemodell' loaded
+[2021-11-11 16:48:36] New resource 'sarp_gates' loaded
+[2021-11-11 16:48:36] New resource 'sarp_groups' loaded
+[2021-11-11 16:48:37] New resource 'sarp_groupscripting' loaded
+[2021-11-11 16:48:37] New resource 'sarp_handling' loaded
+[2021-11-11 16:48:38] New resource 'sarp_hud' loaded
+[2021-11-11 16:48:38] New resource 'sarp_interaction' loaded
+[2021-11-11 16:48:38] New resource 'sarp_interiors' loaded
+[2021-11-11 16:48:40] New resource 'sarp_inventory' loaded
+[2021-11-11 16:48:41] New resource 'sarp_kresz-mods' loaded
+[2021-11-11 16:48:41] New resource 'sarp_kreszmap' loaded
+[2021-11-11 16:48:41] New resource 'sarp_licenses' loaded
+[2021-11-11 16:48:41] New resource 'sarp_loader' loaded
+[2021-11-11 16:48:41] New resource 'sarp_logs' loaded
+[2021-11-11 16:48:42] New resource 'sarp_maps' loaded
+[2021-11-11 16:48:42] New resource 'sarp_minigames' loaded
+[2021-11-11 16:48:42] New resource 'sarp_mods_obj' loaded
+[2021-11-11 16:48:42] WARNING: Ignoring duplicate client file in resource 'sarp_mods_skin': 'files/41.txd'
+[2021-11-11 16:48:42] WARNING: Ignoring duplicate client file in resource 'sarp_mods_skin': 'files/244.dff'
+[2021-11-11 16:48:42] WARNING: Ignoring duplicate client file in resource 'sarp_mods_skin': 'files/244.txd'
+[2021-11-11 16:48:45] New resource 'sarp_mods_skin' loaded
+[2021-11-11 16:48:49] New resource 'sarp_mods_veh' loaded
+[2021-11-11 16:48:49] New resource 'sarp_mods_weapon' loaded
+[2021-11-11 16:48:50] New resource 'sarp_modstarter' loaded
+[2021-11-11 16:48:50] New resource 'sarp_nametag' loaded
+[2021-11-11 16:48:50] New resource 'sarp_newdebug' loaded
+[2021-11-11 16:48:50] New resource 'sarp_newhandling' loaded
+[2021-11-11 16:48:50] New resource 'sarp_newtuning' loaded
+[2021-11-11 16:48:50] New resource 'sarp_npcs' loaded
+[2021-11-11 16:48:51] New resource 'sarp_paintjobs' loaded
+[2021-11-11 16:48:51] New resource 'sarp_performance' loaded
+[2021-11-11 16:48:52] New resource 'sarp_phone' loaded
+[2021-11-11 16:48:52] New resource 'sarp_ppshop' loaded
+[2021-11-11 16:48:52] New resource 'sarp_remove' loaded
+[2021-11-11 16:48:52] New resource 'sarp_removelv' loaded
+[2021-11-11 16:48:52] New resource 'sarp_service' loaded
+[2021-11-11 16:48:52] New resource 'sarp_shadername' loaded
+[2021-11-11 16:48:52] WARNING: Ignoring duplicate client file in resource 'sarp_shaders': 'assets/cube_env256.dds'
+[2021-11-11 16:48:52] New resource 'sarp_shaders' loaded
+[2021-11-11 16:48:52] New resource 'sarp_shop' loaded
+[2021-11-11 16:48:52] New resource 'sarp_skinshop' loaded
+[2021-11-11 16:48:52] New resource 'sarp_snow' loaded
+[2021-11-11 16:48:52] New resource 'sarp_streamer' loaded
+[2021-11-11 16:48:52] New resource 'sarp_tempomat' loaded
+[2021-11-11 16:48:52] New resource 'sarp_textures' loaded
+[2021-11-11 16:48:52] New resource 'sarp_ticket' loaded
+[2021-11-11 16:48:52] New resource 'sarp_tips' loaded
+[2021-11-11 16:48:53] New resource 'sarp_tuning' loaded
+[2021-11-11 16:48:54] New resource 'sarp_ujtuningeljaras' loaded
+[2021-11-11 16:48:54] New resource 'sarp_vehicles' loaded
+[2021-11-11 16:48:54] New resource 'sarp_water' loaded
+[2021-11-11 16:48:54] New resource 'sarp_weapons' loaded
+[2021-11-11 16:48:54] New resource 'sarp_weaponsticker' loaded
+[2021-11-11 16:48:54] New resource 'sarp_weather' loaded
+[2021-11-11 16:48:54] New resource 'sarp_wheels' loaded
+[2021-11-11 16:48:54] New resource 'sarp_whitelist' loaded
+[2021-11-11 16:48:54] New resource 'sarp_workaround' loaded
+[2021-11-11 16:48:54] New resource 'shadername' loaded
+[2021-11-11 16:48:55] New resource 'voicerp' loaded
+[2021-11-11 16:48:55] ERROR: Not processing resource 'hedit' as it has duplicates on different paths:
+                  Path #1: "resources\[gameplay]\hedit"
+                  Path #2: "resources\[asc-content]\[renZ_resourcers]\hedit"
+[2021-11-11 16:48:55] ERROR: Not processing resource 'voice' as it has duplicates on different paths:
+                  Path #1: "resources\[gameplay]\voice"
+                  Path #2: "resources\[asc-content]\[renZ_resourcers]\voice"
+[2021-11-11 16:48:55] Resources: 280 loaded, 0 failed
+[2021-11-11 16:49:04] Starting sarp_ui
+[2021-11-11 16:49:04] startResource: Resource 'sarp_ui' started
+[2021-11-11 16:49:04] ADMIN: Resource 'sarp_ui' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:05] Starting sarp_accounts
+[2021-11-11 16:49:05] ERROR: [asc-content]\[renZ_resourcers]\sarp_accounts\sourceS.lua:563: exports: Call to non-running server resource (sarp_admin) [string "?"]
+[2021-11-11 16:49:05] ERROR: [asc-content]\[renZ_resourcers]\sarp_accounts\sourceS.lua:671: exports: Call to non-running server resource (sarp_admin) [string "?"]
+[2021-11-11 16:49:05] startResource: Resource 'sarp_accounts' started
+[2021-11-11 16:49:05] ADMIN: Resource 'sarp_accounts' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:06] WARNING: [asc-content]\[renZ_resourcers]\sarp_accounts\sourceS.lua:163: Bad argument @ 'dbQuery' [Expected db-connection at argument 3, got boolean]
+[2021-11-11 16:49:07] Starting sarp_3dview
+[2021-11-11 16:49:07] startResource: Resource 'sarp_3dview' started
+[2021-11-11 16:49:07] ADMIN: Resource 'sarp_3dview' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:09] WARNING: sarp_admin/commands/playerS.lua(Line 883) [Server] setVehicleTurnVelocity is deprecated and may not work in future versions. Please replace with setElementAngularVelocity.
+[2021-11-11 16:49:09] Some files in 'sarp_admin' use deprecated functions.
+[2021-11-11 16:49:09] Use the 'upgrade' command to perform a basic upgrade of resources.
+[2021-11-11 16:49:09] Starting sarp_admin
+[2021-11-11 16:49:09] ERROR: [asc-content]\[renZ_resourcers]\sarp_admin\sourceS.lua:5: exports: Call to non-running server resource (sarp_logs) [string "?"]
+[2021-11-11 16:49:09] ERROR: [asc-content]\[renZ_resourcers]\sarp_admin\sourceS.lua:60: exports: Call to non-running server resource (sarp_database) [string "?"]
+[2021-11-11 16:49:09] ERROR: [asc-content]\[renZ_resourcers]\sarp_admin\sourceS.lua:186: exports: Call to non-running server resource (sarp_core) [string "?"]
+[2021-11-11 16:49:09] startResource: Resource 'sarp_admin' started
+[2021-11-11 16:49:09] ADMIN: Resource 'sarp_admin' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:11] Starting sarp_achievements
+[2021-11-11 16:49:11] startResource: Resource 'sarp_achievements' started
+[2021-11-11 16:49:11] ADMIN: Resource 'sarp_achievements' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:13] Starting sarp_alert
+[2021-11-11 16:49:13] startResource: Resource 'sarp_alert' started
+[2021-11-11 16:49:13] ADMIN: Resource 'sarp_alert' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:15] ERROR: [asc-content]\[renZ_resourcers]\sarp_admin\sourceS.lua:186: exports: Call to non-running server resource (sarp_core) [string "?"]  [DUP x2]
+[2021-11-11 16:49:15] Starting sarp_animation
+[2021-11-11 16:49:15] ERROR: [asc-content]\[renZ_resourcers]\sarp_admin\sourceS.lua:186: exports: Call to non-running server resource (sarp_core) [string "?"]
+[2021-11-11 16:49:15] startResource: Resource 'sarp_animation' started
+[2021-11-11 16:49:15] ADMIN: Resource 'sarp_animation' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:17] Starting sarp_anticheat
+[2021-11-11 16:49:17] startResource: Resource 'sarp_anticheat' started
+[2021-11-11 16:49:17] ADMIN: Resource 'sarp_anticheat' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:21] Starting sarp_assets
+[2021-11-11 16:49:21] ERROR: [asc-content]\[renZ_resourcers]\sarp_admin\sourceS.lua:186: exports: Call to non-running server resource (sarp_core) [string "?"]  [DUP x2]
+[2021-11-11 16:49:21] startResource: Resource 'sarp_assets' started
+[2021-11-11 16:49:21] ADMIN: Resource 'sarp_assets' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:23] Starting sarp_boneattach
+[2021-11-11 16:49:23] ERROR: [asc-content]\[renZ_resourcers]\sarp_admin\sourceS.lua:186: exports: Call to non-running server resource (sarp_core) [string "?"]
+[2021-11-11 16:49:23] startResource: Resource 'sarp_boneattach' started
+[2021-11-11 16:49:23] ADMIN: Resource 'sarp_boneattach' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:27] Starting sarp_cardoors
+[2021-11-11 16:49:27] startResource: Resource 'sarp_cardoors' started
+[2021-11-11 16:49:27] ADMIN: Resource 'sarp_cardoors' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:29] ERROR: [asc-content]\[renZ_resourcers]\sarp_admin\sourceS.lua:186: exports: Call to non-running server resource (sarp_core) [string "?"]
+[2021-11-11 16:49:29] Starting sarp_carshop
+[2021-11-11 16:49:29] ERROR: [asc-content]\[renZ_resourcers]\sarp_admin\sourceS.lua:186: exports: Call to non-running server resource (sarp_core) [string "?"]
+[2021-11-11 16:49:29] startResource: Resource 'sarp_carshop' started
+[2021-11-11 16:49:29] ADMIN: Resource 'sarp_carshop' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:31] Starting sarp_chat
+[2021-11-11 16:49:31] ERROR: [asc-content]\[renZ_resourcers]\sarp_chat\sourceS.lua:234: exports: Call to non-running server resource (sarp_database) [string "?"]
+[2021-11-11 16:49:31] startResource: Resource 'sarp_chat' started
+[2021-11-11 16:49:31] ADMIN: Resource 'sarp_chat' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:32] Starting sarp_compiler
+[2021-11-11 16:49:32] ERROR: [asc-content]\[renZ_resourcers]\sarp_admin\sourceS.lua:186: exports: Call to non-running server resource (sarp_core) [string "?"]
+[2021-11-11 16:49:32] ERROR: [asc-content]\[renZ_resourcers]\sarp_admin\sourceS.lua:186: exports: Call to non-running server resource (sarp_core) [string "?"]
+[2021-11-11 16:49:32] startResource: Resource 'sarp_compiler' started
+[2021-11-11 16:49:32] ADMIN: Resource 'sarp_compiler' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:34] Starting sarp_controls
+[2021-11-11 16:49:34] startResource: Resource 'sarp_controls' started
+[2021-11-11 16:49:34] ADMIN: Resource 'sarp_controls' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:38] ERROR: [asc-content]\[renZ_resourcers]\sarp_admin\sourceS.lua:186: exports: Call to non-running server resource (sarp_core) [string "?"]
+[2021-11-11 16:49:54] Starting sarp_core
+[2021-11-11 16:49:54] startResource: Resource 'sarp_core' started
+[2021-11-11 16:49:54] ADMIN: Resource 'sarp_core' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:56] Starting sarp_crosshair
+[2021-11-11 16:49:56] startResource: Resource 'sarp_crosshair' started
+[2021-11-11 16:49:56] ADMIN: Resource 'sarp_crosshair' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:49:59] Starting sarp_damage
+[2021-11-11 16:49:59] startResource: Resource 'sarp_damage' started
+[2021-11-11 16:49:59] ADMIN: Resource 'sarp_damage' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:50:01] Starting sarp_dashboard
+[2021-11-11 16:50:01] startResource: Resource 'sarp_dashboard' started
+[2021-11-11 16:50:01] ADMIN: Resource 'sarp_dashboard' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:50:03] Starting sarp_database
+[2021-11-11 16:50:05] WARNING: [asc-content]\[renZ_resourcers]\sarp_database\sourceS.lua:8: Bad usage @ 'dbConnect' [Access denied for user 'u5179_rUb1a3jfZ3'@'187.19.246.26' (using password: YES)]
+[2021-11-11 16:50:05] [MySQL]: Failed to connect the database.
+[2021-11-11 16:50:05] ERROR: [asc-content]\[renZ_resourcers]\sarp_database\sourceS.lua:12: [MySQL]: Sikertelen kapcsolódás az adatbázishoz!
+[2021-11-11 16:50:05] Start up of resource sarp_database cancelled by script
+[2021-11-11 16:50:05] Stopping sarp_database
+[2021-11-11 16:50:05] startResource: Failed to start resource 'sarp_database'
+[2021-11-11 16:50:06] Starting sarp_death
+[2021-11-11 16:50:06] startResource: Resource 'sarp_death' started
+[2021-11-11 16:50:06] ADMIN: Resource 'sarp_death' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:50:08] Starting sarp_dpg
+[2021-11-11 16:50:08] startResource: Resource 'sarp_dpg' started
+[2021-11-11 16:50:08] ADMIN: Resource 'sarp_dpg' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_anticheat]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_database]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_core]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_assets]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_ui]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_newhandling]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_logs]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_hud]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_admin]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_removelv]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_water]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_maps]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_kreszmap]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_kresz-mods]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_mods_weapon]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_mods_veh]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_mods_skin]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_mods_obj]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_textures]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_controls]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_alert]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_3dview]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_boneattach]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_weather]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_inventory]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_interiors]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_vehicles]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_nametag]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_chat]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_dashboard]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_damage]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_carshop]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_licenses]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_bank]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_loader]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_npcs]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_shop]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_groups]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_groupscripting]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_crosshair]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_weapons]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_newdebug]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_performance]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_interaction]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_fuel]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_minigames]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_death]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_tempomat]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_paintjobs]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_remove]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_phone]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_ppshop]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_accounts]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_tips]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_ticket]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_animation]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_skinshop]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_cardoors]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_garagemodell]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_gates]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_service]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_wheels]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_newtuning]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_ujtuningeljaras]
+[2021-11-11 16:50:09] WARNING: [asc-content]\[renZ_resourcers]\sarp_dpg\sourceS.lua:94: Access denied @ 'xmlLoadFile' [ModifyOtherObjects in ACL denied resource sarp_dpg to access sarp_weaponsticker]
+[2021-11-11 16:50:11] Starting sarp_fuel
+[2021-11-11 16:50:11] startResource: Resource 'sarp_fuel' started
+[2021-11-11 16:50:11] ADMIN: Resource 'sarp_fuel' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 16:50:17] QUIT: EB|09-B|1SGT.Renan left the game [Quit]
+[2021-11-11 16:50:19] CONNECT: EB|09-B|1SGT.Renan connected (IP: 192.168.1.2  Serial: 57AC3496D00DC498B3DAF40CF91806F3  Version: 1.5.9-9.21024.0)
+[2021-11-11 16:50:19] JOIN: EB|09-B|1SGT.Renan joined the game (IP: 192.168.1.2)
+[2021-11-11 16:50:21] WARNING: [asc-content]\[renZ_resourcers]\sarp_accounts\sourceS.lua:163: Bad argument @ 'dbQuery' [Expected db-connection at argument 3, got boolean]
+[2021-11-11 16:51:06] Server stopped!
+[2021-11-11 16:51:06] Stopping resources...........................
+[2021-11-11 16:51:06] ERROR: [renZ_resourcers]\sarp_admin\sourceS.lua:45: Bad argument @ 'setElementData' [Expected element at argument 1, got boolean]
+[2021-11-11 16:51:06] Closing SQLite3 database
+==================================================================
+= Multi Theft Auto: San Andreas v1.5.9
+==================================================================
+= Server name      : Default MTA Server
+= Server IP address: auto
+= Server port      : 22003
+= 
+= Log file         : .. 1.5/Server/mods/deathmatch/logs/server.log
+= Maximum players  : 32
+= HTTP port        : 22005
+= Voice Chat       : Disabled
+= Bandwidth saving : Medium
+==================================================================
+[2021-11-11 17:55:07] Resources: 199 loaded, 0 failed
+[2021-11-11 17:55:07] Starting resources...
+[2021-11-11 17:55:07] Server minclientversion is now 1.5.8-9.20927.0
+[2021-11-11 17:55:07] Gamemode 'play' started.
+[2021-11-11 17:55:07] Authorized serial account protection is enabled for the ACL group(s): `Admin`  See http://mtasa.com/authserial
+[2021-11-11 17:55:07] WARNING: <owner_email_address> not set
+[2021-11-11 17:55:07] Server started and is ready to accept connections!
+[2021-11-11 17:55:07] To stop the server, type 'shutdown' or press Ctrl-C
+[2021-11-11 17:55:07] Type 'help' for a list of commands.
+[2021-11-11 17:55:08] Querying MTA master server... success! (Auto detected IP:187.19.246.26)
+[2021-11-11 18:13:36] New resource 'renZ_lojinha' loaded
+[2021-11-11 18:13:36] Resources: 200 loaded, 0 failed
+[2021-11-11 18:14:03] CONNECT: EB|09-B|1SGT.Renan connected (IP: 192.168.1.2  Serial: 57AC3496D00DC498B3DAF40CF91806F3  Version: 1.5.9-9.21024.0)
+[2021-11-11 18:14:05] JOIN: EB|09-B|1SGT.Renan joined the game (IP: 192.168.1.2)
+[2021-11-11 18:15:36] LOGIN: (Everyone, Admin, Console, Staff) EB|09-B|1SGT.Renan successfully logged in as 'Lucas' (IP: 192.168.1.2  Serial: 57AC3496D00DC498B3DAF40CF91806F3)
+[2021-11-11 18:15:48] Starting renZ_GetPosition
+[2021-11-11 18:15:48] startResource: Resource 'renZ_GetPosition' started
+[2021-11-11 18:15:48] ADMIN: Resource 'renZ_GetPosition' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:15:50] WARNING: renZ_Commands/server_S.lua(Line 187) [Server] setVehicleTurnVelocity is deprecated and may not work in future versions. Please replace with setElementAngularVelocity.
+[2021-11-11 18:15:50] Some files in 'renZ_Commands' use deprecated functions.
+[2021-11-11 18:15:50] Use the 'upgrade' command to perform a basic upgrade of resources.
+[2021-11-11 18:15:50] Starting renZ_Commands
+[2021-11-11 18:15:50] startResource: Resource 'renZ_Commands' started
+[2021-11-11 18:15:50] ADMIN: Resource 'renZ_Commands' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:15:52] Starting renZ_MessageAdmin
+[2021-11-11 18:15:52] startResource: Resource 'renZ_MessageAdmin' started
+[2021-11-11 18:15:52] ADMIN: Resource 'renZ_MessageAdmin' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:16:12] Starting renZ_lojinha
+[2021-11-11 18:16:12] startResource: Resource 'renZ_lojinha' started
+[2021-11-11 18:16:12] ADMIN: Resource 'renZ_lojinha' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:17:12] ADMIN: Resource 'renZ_lojinha' stopped by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:17:12] Stopping renZ_lojinha
+[2021-11-11 18:17:24] ADMIN: EB|09-B|1SGT.Renan has slapped EB|09-B|1SGT.Renan (20 HP)
+[2021-11-11 18:17:24] ADMIN: EB|09-B|1SGT.Renan has slapped EB|09-B|1SGT.Renan (20 HP)
+[2021-11-11 18:17:24] ADMIN: EB|09-B|1SGT.Renan has slapped EB|09-B|1SGT.Renan (20 HP)
+[2021-11-11 18:17:24] ADMIN: EB|09-B|1SGT.Renan has slapped EB|09-B|1SGT.Renan (20 HP)
+[2021-11-11 18:17:24] ADMIN: EB|09-B|1SGT.Renan has slapped EB|09-B|1SGT.Renan (20 HP)
+[2021-11-11 18:17:33] QUIT: EB|09-B|1SGT.Renan left the game [Quit]
+[2021-11-11 18:17:35] CONNECT: EB|09-B|1SGT.Renan connected (IP: 192.168.1.2  Serial: 57AC3496D00DC498B3DAF40CF91806F3  Version: 1.5.9-9.21024.0)
+[2021-11-11 18:17:35] JOIN: EB|09-B|1SGT.Renan joined the game (IP: 192.168.1.2)
+[2021-11-11 18:17:38] LOGIN: (Everyone, Admin, Console, Staff) EB|09-B|1SGT.Renan successfully logged in as 'Lucas' (IP: 192.168.1.2  Serial: 57AC3496D00DC498B3DAF40CF91806F3)
+[2021-11-11 18:18:10] Starting renZ_lojinha
+[2021-11-11 18:18:10] startResource: Resource 'renZ_lojinha' started
+[2021-11-11 18:18:10] ADMIN: Resource 'renZ_lojinha' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:19:17] ADMIN: Resource 'renZ_GetPosition' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:19:17] Stopping renZ_GetPosition
+[2021-11-11 18:19:17] Starting renZ_GetPosition
+[2021-11-11 18:19:17] renZ_GetPosition restarted successfully
+[2021-11-11 18:19:19] ADMIN: Resource 'renZ_GetPosition' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:19:19] Stopping renZ_GetPosition
+[2021-11-11 18:19:19] Starting renZ_GetPosition
+[2021-11-11 18:19:19] renZ_GetPosition restarted successfully
+[2021-11-11 18:19:20] ADMIN: Resource 'renZ_GetPosition' stopped by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:19:20] Stopping renZ_GetPosition
+[2021-11-11 18:19:27] Starting renZ_GetPosition
+[2021-11-11 18:19:27] startResource: Resource 'renZ_GetPosition' started
+[2021-11-11 18:19:27] ADMIN: Resource 'renZ_GetPosition' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:19:32] ADMIN: Resource 'renZ_lojinha' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:19:32] Stopping renZ_lojinha
+[2021-11-11 18:19:32] Resource 'renZ_lojinha' changed, reloading and starting
+[2021-11-11 18:19:32] Starting renZ_lojinha
+[2021-11-11 18:19:32] renZ_lojinha restarted successfully
+[2021-11-11 18:19:48] ADMIN: Resource 'renZ_lojinha' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:19:48] Stopping renZ_lojinha
+[2021-11-11 18:19:48] Resource 'renZ_lojinha' changed, reloading and starting
+[2021-11-11 18:19:48] Starting renZ_lojinha
+[2021-11-11 18:19:48] renZ_lojinha restarted successfully
+[2021-11-11 18:19:59] ADMIN: Resource 'renZ_lojinha' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:19:59] Stopping renZ_lojinha
+[2021-11-11 18:19:59] Resource 'renZ_lojinha' changed, reloading and starting
+[2021-11-11 18:19:59] Starting renZ_lojinha
+[2021-11-11 18:19:59] renZ_lojinha restarted successfully
+[2021-11-11 18:20:13] ADMIN: Resource 'renZ_lojinha' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:20:13] Stopping renZ_lojinha
+[2021-11-11 18:20:14] Resource 'renZ_lojinha' changed, reloading and starting
+[2021-11-11 18:20:14] Starting renZ_lojinha
+[2021-11-11 18:20:14] renZ_lojinha restarted successfully
+[2021-11-11 18:20:24] ADMIN: Resource 'renZ_lojinha' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:20:24] Stopping renZ_lojinha
+[2021-11-11 18:20:24] Resource 'renZ_lojinha' changed, reloading and starting
+[2021-11-11 18:20:24] Starting renZ_lojinha
+[2021-11-11 18:20:24] renZ_lojinha restarted successfully
+[2021-11-11 18:20:30] ADMIN: Resource 'renZ_lojinha' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:20:30] Stopping renZ_lojinha
+[2021-11-11 18:20:30] Resource 'renZ_lojinha' changed, reloading and starting
+[2021-11-11 18:20:30] Starting renZ_lojinha
+[2021-11-11 18:20:30] renZ_lojinha restarted successfully
+[2021-11-11 18:20:37] ADMIN: Resource 'renZ_lojinha' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:20:37] Stopping renZ_lojinha
+[2021-11-11 18:20:37] Resource 'renZ_lojinha' changed, reloading and starting
+[2021-11-11 18:20:37] Starting renZ_lojinha
+[2021-11-11 18:20:37] renZ_lojinha restarted successfully
+[2021-11-11 18:20:44] ADMIN: Resource 'renZ_lojinha' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:20:44] Stopping renZ_lojinha
+[2021-11-11 18:20:44] Resource 'renZ_lojinha' changed, reloading and starting
+[2021-11-11 18:20:44] Starting renZ_lojinha
+[2021-11-11 18:20:44] renZ_lojinha restarted successfully
+[2021-11-11 18:20:55] ADMIN: Resource 'renZ_lojinha' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:20:55] Stopping renZ_lojinha
+[2021-11-11 18:20:55] Resource 'renZ_lojinha' changed, reloading and starting
+[2021-11-11 18:20:55] Starting renZ_lojinha
+[2021-11-11 18:20:55] renZ_lojinha restarted successfully
+[2021-11-11 18:21:12] ADMIN: EB|09-B|1SGT.Renan has given EB|09-B|1SGT.Renan 'AK-47'
+[2021-11-11 18:21:12] ADMIN: EB|09-B|1SGT.Renan has given EB|09-B|1SGT.Renan 'AK-47'
+[2021-11-11 18:21:12] ADMIN: EB|09-B|1SGT.Renan has given EB|09-B|1SGT.Renan 'AK-47'
+[2021-11-11 18:21:20] ADMIN: Resource 'renZ_lojinha' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:21:20] Stopping renZ_lojinha
+[2021-11-11 18:21:20] Resource 'renZ_lojinha' changed, reloading and starting
+[2021-11-11 18:21:20] Starting renZ_lojinha
+[2021-11-11 18:21:20] renZ_lojinha restarted successfully
+[2021-11-11 18:21:38] ADMIN: Resource 'renZ_lojinha' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:21:38] Stopping renZ_lojinha
+[2021-11-11 18:21:38] Resource 'renZ_lojinha' changed, reloading and starting
+[2021-11-11 18:21:38] Starting renZ_lojinha
+[2021-11-11 18:21:38] renZ_lojinha restarted successfully
+[2021-11-11 18:21:57] ADMIN: Resource 'renZ_lojinha' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:21:57] Stopping renZ_lojinha
+[2021-11-11 18:21:57] Resource 'renZ_lojinha' changed, reloading and starting
+[2021-11-11 18:21:57] Starting renZ_lojinha
+[2021-11-11 18:21:57] renZ_lojinha restarted successfully
+[2021-11-11 18:22:17] ADMIN: Resource 'renZ_lojinha' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:22:17] Stopping renZ_lojinha
+[2021-11-11 18:22:17] Starting renZ_lojinha
+[2021-11-11 18:22:17] Failed to start resource item Loja-Vinne.map in renZ_lojinha
+[2021-11-11 18:22:17] ERROR: Unable to restart resource renZ_lojinha
+[2021-11-11 18:22:32] Starting renZ_lojinha
+[2021-11-11 18:22:32] startResource: Resource 'renZ_lojinha' started
+[2021-11-11 18:22:32] ADMIN: Resource 'renZ_lojinha' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:23:49] ADMIN: Resource 'renZ_lojinha' stopped by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:23:49] Stopping renZ_lojinha
+[2021-11-11 18:23:50] Resource 'renZ_lojinha' changed, reloading and starting
+[2021-11-11 18:23:50] Starting renZ_lojinha
+[2021-11-11 18:23:50] startResource: Resource 'renZ_lojinha' started
+[2021-11-11 18:23:50] ADMIN: Resource 'renZ_lojinha' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:24:11] ERROR: Resource 'renZ_lojinha' has been removed while running! Stopping resource.
+[2021-11-11 18:24:11] Stopping renZ_lojinha
+[2021-11-11 18:24:11] New resource 'renZ_lojinha2' loaded
+[2021-11-11 18:24:11] Resources: 200 loaded, 0 failed
+[2021-11-11 18:24:23] Starting renZ_lojinha2
+[2021-11-11 18:24:23] startResource: Resource 'renZ_lojinha2' started
+[2021-11-11 18:24:23] ADMIN: Resource 'renZ_lojinha2' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:26:06] New resource 'renZ_drugsCoca' loaded
+[2021-11-11 18:26:06] New resource 'renZ_invCoca' loaded
+[2021-11-11 18:26:06] New resource 'renZ_notices' loaded
+[2021-11-11 18:26:06] Resources: 203 loaded, 0 failed
+[2021-11-11 18:26:26] Starting renZ_drugsCoca
+[2021-11-11 18:26:26] startResource: Resource 'renZ_drugsCoca' started
+[2021-11-11 18:26:26] ADMIN: Resource 'renZ_drugsCoca' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:26:29] Starting renZ_invCoca
+[2021-11-11 18:26:29] startResource: Resource 'renZ_invCoca' started
+[2021-11-11 18:26:29] ADMIN: Resource 'renZ_invCoca' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:26:30] Starting renZ_notices
+[2021-11-11 18:26:30] startResource: Resource 'renZ_notices' started
+[2021-11-11 18:26:30] ADMIN: Resource 'renZ_notices' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:29:14] ADMIN: Resource 'renZ_drugsCoca' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:29:14] Stopping renZ_drugsCoca
+[2021-11-11 18:29:14] Resource 'renZ_drugsCoca' changed, reloading and starting
+[2021-11-11 18:29:14] Starting renZ_drugsCoca
+[2021-11-11 18:29:14] renZ_drugsCoca restarted successfully
+[2021-11-11 18:29:16] ADMIN: Resource 'renZ_invCoca' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:29:16] Stopping renZ_invCoca
+[2021-11-11 18:29:16] Starting renZ_invCoca
+[2021-11-11 18:29:16] renZ_invCoca restarted successfully
+[2021-11-11 18:29:29] ERROR: Resource 'renZ_drugsCoca' has been removed while running! Stopping resource.
+[2021-11-11 18:29:29] ERROR: Resource 'renZ_invCoca' has been removed while running! Stopping resource.
+[2021-11-11 18:29:29] ERROR: Resource 'renZ_notices' has been removed while running! Stopping resource.
+[2021-11-11 18:29:29] Stopping renZ_drugsCoca
+[2021-11-11 18:29:29] Stopping renZ_invCoca
+[2021-11-11 18:29:29] Stopping renZ_notices
+[2021-11-11 18:29:29] New resource 'drogaCoca' loaded
+[2021-11-11 18:29:29] New resource 'inventarioCoca' loaded
+[2021-11-11 18:29:29] New resource 'notices' loaded
+[2021-11-11 18:29:29] Resources: 203 loaded, 0 failed
+[2021-11-11 18:29:41] Starting drogaCoca
+[2021-11-11 18:29:41] startResource: Resource 'drogaCoca' started
+[2021-11-11 18:29:41] ADMIN: Resource 'drogaCoca' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:29:42] Starting inventarioCoca
+[2021-11-11 18:29:42] startResource: Resource 'inventarioCoca' started
+[2021-11-11 18:29:42] ADMIN: Resource 'inventarioCoca' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:29:48] ADMIN: Resource 'inventarioCoca' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:29:48] Stopping inventarioCoca
+[2021-11-11 18:29:48] Starting inventarioCoca
+[2021-11-11 18:29:48] inventarioCoca restarted successfully
+[2021-11-11 18:29:53] Starting notices
+[2021-11-11 18:29:53] startResource: Resource 'notices' started
+[2021-11-11 18:29:53] ADMIN: Resource 'notices' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:30:55] ERROR: Resource 'drogaCoca' has been removed while running! Stopping resource.
+[2021-11-11 18:30:55] ERROR: Resource 'inventarioCoca' has been removed while running! Stopping resource.
+[2021-11-11 18:30:55] ERROR: Resource 'notices' has been removed while running! Stopping resource.
+[2021-11-11 18:30:55] Stopping drogaCoca
+[2021-11-11 18:30:55] Stopping inventarioCoca
+[2021-11-11 18:30:55] Stopping notices
+[2021-11-11 18:30:55] New resource 'renZ_drugsCoca' loaded
+[2021-11-11 18:30:55] New resource 'renZ_invCoca' loaded
+[2021-11-11 18:30:55] New resource 'renZ_notices' loaded
+[2021-11-11 18:30:55] Resources: 203 loaded, 0 failed
+[2021-11-11 18:31:07] ADMIN: Resource 'renZ_GetPosition' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:31:07] Stopping renZ_GetPosition
+[2021-11-11 18:31:07] Starting renZ_GetPosition
+[2021-11-11 18:31:07] renZ_GetPosition restarted successfully
+[2021-11-11 18:31:08] ADMIN: Resource 'renZ_Commands' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:31:08] Stopping renZ_Commands
+[2021-11-11 18:31:08] Starting renZ_Commands
+[2021-11-11 18:31:08] renZ_Commands restarted successfully
+[2021-11-11 18:31:12] ADMIN: Resource 'renZ_MessageAdmin' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:31:12] Stopping renZ_MessageAdmin
+[2021-11-11 18:31:12] Starting renZ_MessageAdmin
+[2021-11-11 18:31:12] renZ_MessageAdmin restarted successfully
+[2021-11-11 18:31:15] Starting renZ_conce
+[2021-11-11 18:31:15] startResource: Resource 'renZ_conce' started
+[2021-11-11 18:31:15] ADMIN: Resource 'renZ_conce' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:31:16] Starting renZ_drugsCoca
+[2021-11-11 18:31:16] startResource: Resource 'renZ_drugsCoca' started
+[2021-11-11 18:31:16] ADMIN: Resource 'renZ_drugsCoca' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:31:19] Starting renZ_invCoca
+[2021-11-11 18:31:19] startResource: Resource 'renZ_invCoca' started
+[2021-11-11 18:31:19] ADMIN: Resource 'renZ_invCoca' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:31:23] Starting renZ_markers
+[2021-11-11 18:31:23] startResource: Resource 'renZ_markers' started
+[2021-11-11 18:31:23] ADMIN: Resource 'renZ_markers' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:31:25] Starting renZ_notices
+[2021-11-11 18:31:25] startResource: Resource 'renZ_notices' started
+[2021-11-11 18:31:25] ADMIN: Resource 'renZ_notices' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:31:27] Starting renZ_pro
+[2021-11-11 18:31:27] startResource: Resource 'renZ_pro' started
+[2021-11-11 18:31:27] ADMIN: Resource 'renZ_pro' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:31:30] ADMIN: Resource 'renZ_lojinha2' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:31:30] Stopping renZ_lojinha2
+[2021-11-11 18:31:30] Starting renZ_lojinha2
+[2021-11-11 18:31:30] renZ_lojinha2 restarted successfully
+[2021-11-11 18:31:36] ADMIN: Resource 'renZ_conce' stopped by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:31:36] Stopping renZ_conce
+[2021-11-11 18:34:43] New resource 'renZ_cursor' loaded
+[2021-11-11 18:34:43] Resources: 204 loaded, 0 failed
+[2021-11-11 18:35:01] Starting renZ_cursor
+[2021-11-11 18:35:01] startResource: Resource 'renZ_cursor' started
+[2021-11-11 18:35:01] ADMIN: Resource 'renZ_cursor' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-11 18:35:14] ADMIN: EB|09-B|1SGT.Renan has set EB|09-B|1SGT.Renan's money to 999999
+[2021-11-11 18:38:06] WARNING: [asc-content]\[renZ_resourcers]\renZ_drugsCoca\s_droga.lua:59: Bad argument @ 'getElementData' [Expected element at argument 1, got boolean]
+[2021-11-11 18:40:18] QUIT: EB|09-B|1SGT.Renan left the game [Quit]
+==================================================================
+= Multi Theft Auto: San Andreas v1.5.9
+==================================================================
+= Server name      : Default MTA Server
+= Server IP address: auto
+= Server port      : 22003
+= 
+= Log file         : .. 1.5/Server/mods/deathmatch/logs/server.log
+= Maximum players  : 32
+= HTTP port        : 22005
+= Voice Chat       : Disabled
+= Bandwidth saving : Medium
+==================================================================
+[2021-11-12 00:39:08] Resources: 205 loaded, 0 failed
+[2021-11-12 00:39:08] Starting resources...
+[2021-11-12 00:39:08] Server minclientversion is now 1.5.8-9.20927.0
+[2021-11-12 00:39:09] Gamemode 'play' started.
+[2021-11-12 00:39:09] Authorized serial account protection is enabled for the ACL group(s): `Admin`  See http://mtasa.com/authserial
+[2021-11-12 00:39:09] WARNING: <owner_email_address> not set
+[2021-11-12 00:39:09] Server started and is ready to accept connections!
+[2021-11-12 00:39:09] To stop the server, type 'shutdown' or press Ctrl-C
+[2021-11-12 00:39:09] Type 'help' for a list of commands.
+[2021-11-12 00:39:09] Querying MTA master server... success! (Auto detected IP:187.19.246.26)
+[2021-11-12 00:41:12] CONNECT: EB|09-B|1SGT.Renan connected (IP: 192.168.1.2  Serial: 57AC3496D00DC498B3DAF40CF91806F3  Version: 1.5.9-9.21024.0)
+[2021-11-12 00:41:14] JOIN: EB|09-B|1SGT.Renan joined the game (IP: 192.168.1.2)
+[2021-11-12 00:44:14] LOGIN: (Everyone, Admin, Console, Staff) EB|09-B|1SGT.Renan successfully logged in as 'Lucas' (IP: 192.168.1.2  Serial: 57AC3496D00DC498B3DAF40CF91806F3)
+[2021-11-12 00:44:24] Starting [Hype]Plotagem
+[2021-11-12 00:44:24] startResource: Resource '[Hype]Plotagem' started
+[2021-11-12 00:44:24] ADMIN: Resource '[Hype]Plotagem' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 00:44:41] ADMIN: EB|09-B|1SGT.Renan has given EB|09-B|1SGT.Renan a 'Police LS'" 
+[2021-11-12 00:44:45] ADMIN: EB|09-B|1SGT.Renan has given EB|09-B|1SGT.Renan a 'Police LV'" 
+[2021-11-12 00:44:48] ADMIN: EB|09-B|1SGT.Renan has given EB|09-B|1SGT.Renan a 'Police SF'" 
+[2021-11-12 00:44:58] ADMIN: EB|09-B|1SGT.Renan has given EB|09-B|1SGT.Renan a 'Police Ranger'" 
+[2021-11-12 00:45:01] ADMIN: EB|09-B|1SGT.Renan has given EB|09-B|1SGT.Renan a 'Police Maverick'" 
+[2021-11-12 00:45:03] ADMIN: EB|09-B|1SGT.Renan has destroyed vehicle of EB|09-B|1SGT.Renan
+[2021-11-12 00:49:41] ADMIN: EB|09-B|1SGT.Renan has destroyed vehicle of EB|09-B|1SGT.Renan
+[2021-11-12 00:52:39] ADMIN: EB|09-B|1SGT.Renan has given EB|09-B|1SGT.Renan a 'Stratum'" 
+[2021-11-12 00:54:41] ADMIN: EB|09-B|1SGT.Renan has changed color of EB|09-B|1SGT.Renan's vehicle
+[2021-11-12 00:54:47] ADMIN: EB|09-B|1SGT.Renan has changed paint job of EB|09-B|1SGT.Renan's vehicle to 1
+[2021-11-12 00:55:07] ADMIN: EB|09-B|1SGT.Renan has destroyed vehicle of EB|09-B|1SGT.Renan
+[2021-11-12 00:55:08] ADMIN: EB|09-B|1SGT.Renan has given EB|09-B|1SGT.Renan a 'Stratum'" 
+[2021-11-12 00:55:48] ADMIN: EB|09-B|1SGT.Renan has destroyed vehicle of EB|09-B|1SGT.Renan
+[2021-11-12 00:55:50] ADMIN: EB|09-B|1SGT.Renan has given EB|09-B|1SGT.Renan a 'Stratum'" 
+[2021-11-12 01:10:50] New resource 'renZ_carX' loaded
+[2021-11-12 01:10:50] Resources: 206 loaded, 0 failed
+[2021-11-12 01:11:04] Starting renZ_carX
+[2021-11-12 01:11:04] startResource: Resource 'renZ_carX' started
+[2021-11-12 01:11:04] ADMIN: Resource 'renZ_carX' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:11:38] ADMIN: Resource 'renZ_carX' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:11:38] Stopping renZ_carX
+[2021-11-12 01:11:39] Starting renZ_carX
+[2021-11-12 01:11:39] renZ_carX restarted successfully
+[2021-11-12 01:11:41] ADMIN: Resource 'renZ_carX' stopped by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:11:41] Stopping renZ_carX
+[2021-11-12 01:11:42] Starting renZ_carX
+[2021-11-12 01:11:43] startResource: Resource 'renZ_carX' started
+[2021-11-12 01:11:43] ADMIN: Resource 'renZ_carX' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:13:21] ADMIN: Resource '[Hype]Plotagem' stopped by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:13:21] Stopping [Hype]Plotagem
+[2021-11-12 01:13:33] ADMIN: Resource 'renZ_carX' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:13:33] Stopping renZ_carX
+[2021-11-12 01:13:34] Starting renZ_carX
+[2021-11-12 01:13:34] renZ_carX restarted successfully
+[2021-11-12 01:18:09] ADMIN: Resource 'renZ_carX' stopped by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:18:09] Stopping renZ_carX
+[2021-11-12 01:18:52] New resource 'renZ_cars' loaded
+[2021-11-12 01:18:52] Resources: 207 loaded, 0 failed
+[2021-11-12 01:19:00] Starting renZ_cars
+[2021-11-12 01:19:00] startResource: Resource 'renZ_cars' started
+[2021-11-12 01:19:00] ADMIN: Resource 'renZ_cars' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:19:22] QUIT: EB|09-B|1SGT.Renan left the game [Quit]
+[2021-11-12 01:19:24] CONNECT: EB|09-B|1SGT.Renan connected (IP: 192.168.1.2  Serial: 57AC3496D00DC498B3DAF40CF91806F3  Version: 1.5.9-9.21024.0)
+[2021-11-12 01:19:24] JOIN: EB|09-B|1SGT.Renan joined the game (IP: 192.168.1.2)
+[2021-11-12 01:19:59] LOGIN: (Everyone, Admin, Console, Staff) EB|09-B|1SGT.Renan successfully logged in as 'Lucas' (IP: 192.168.1.2  Serial: 57AC3496D00DC498B3DAF40CF91806F3)
+[2021-11-12 01:20:07] ADMIN: Resource 'renZ_cars' stopped by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:20:07] Stopping renZ_cars
+[2021-11-12 01:20:09] Starting renZ_cars
+[2021-11-12 01:20:09] startResource: Resource 'renZ_cars' started
+[2021-11-12 01:20:09] ADMIN: Resource 'renZ_cars' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:20:19] ADMIN: Resource 'renZ_cars' stopped by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:20:19] Stopping renZ_cars
+[2021-11-12 01:20:22] Starting renZ_carX
+[2021-11-12 01:20:22] startResource: Resource 'renZ_carX' started
+[2021-11-12 01:20:22] ADMIN: Resource 'renZ_carX' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:22:20] ADMIN: Resource 'renZ_carX' stopped by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:22:20] Stopping renZ_carX
+[2021-11-12 01:22:22] Resource 'renZ_carX' changed, reloading and starting
+[2021-11-12 01:22:22] Starting renZ_carX
+[2021-11-12 01:22:22] startResource: Resource 'renZ_carX' started
+[2021-11-12 01:22:22] ADMIN: Resource 'renZ_carX' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:23:25] ADMIN: Resource 'renZ_carX' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:23:25] Stopping renZ_carX
+[2021-11-12 01:23:26] Resource 'renZ_carX' changed, reloading and starting
+[2021-11-12 01:23:26] Starting renZ_carX
+[2021-11-12 01:23:26] renZ_carX restarted successfully
+[2021-11-12 01:23:31] ADMIN: Resource 'renZ_carX' stopped by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:23:31] Stopping renZ_carX
+[2021-11-12 01:23:33] Starting renZ_carX
+[2021-11-12 01:23:33] startResource: Resource 'renZ_carX' started
+[2021-11-12 01:23:33] ADMIN: Resource 'renZ_carX' started by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:23:57] ADMIN: Resource 'renZ_carX' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:23:57] Stopping renZ_carX
+[2021-11-12 01:23:57] Resource 'renZ_carX' changed, reloading and starting
+[2021-11-12 01:23:57] Starting renZ_carX
+[2021-11-12 01:23:57] renZ_carX restarted successfully
+[2021-11-12 01:27:33] ADMIN: Resource 'renZ_carX' restarted by EB|09-B|1SGT.Renan(Lucas)
+[2021-11-12 01:27:33] Stopping renZ_carX
+[2021-11-12 01:27:33] Resource 'renZ_carX' changed, reloading and starting
+[2021-11-12 01:27:33] WARNING: Ignoring duplicate client file in resource 'renZ_carX': 'renZ_Trail.txd'
+[2021-11-12 01:27:33] WARNING: Ignoring duplicate client file in resource 'renZ_carX': 'renZ_Trail.dff'
+[2021-11-12 01:27:33] ERROR: Couldn't find script renZ_Corolla for resource renZ_carX
+[2021-11-12 01:27:33] Loading of resource 'renZ_carX' failed
+[2021-11-12 01:27:33] ERROR: Unable to restart resource renZ_carX
+[2021-11-12 01:27:36] WARNING: admin\server\admin_server.lua:1298: Failed to start resource 'renZ_carX': Couldn't find script renZ_Corolla for resource renZ_carX
+[2021-11-12 01:28:42] WARNING: admin\server\admin_server.lua:1298: Failed to start resource 'renZ_carX': Couldn't find script renZ_Corolla for resource renZ_carX
+[2021-11-12 01:28:44] WARNING: admin\server\admin_server.lua:1298: Failed to start resource 'renZ_carX': Couldn't find script renZ_Corolla for resource renZ_carX
+[2021-11-12 01:28:50] WARNING: admin\server\admin_server.lua:1298: Failed to start resource 'renZ_carX': Couldn't find script renZ_Corolla for resource renZ_carX
+[2021-11-12 01:29:56] WARNING: admin\server\admin_server.lua:1298: Failed to start resource 'renZ_carX': Couldn't find script renZ_Corolla for resource renZ_carX
+[2021-11-12 01:30:02] WARNING: admin\server\admin_server.lua:1298: Failed to start resource 'renZ_carX': Couldn't find script renZ_Corolla for resource renZ_carX  [DUP x2]
+[2021-11-12 01:30:33] Server stopped!
+[2021-11-12 01:30:33] Stopping resources.......................
+[2021-11-12 01:30:34] Closing SQLite3 database

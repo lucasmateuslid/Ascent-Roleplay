@@ -24,12 +24,21 @@ Config = {
 	ADMINS = {acl = "Admin", cmd = "conce", scmd = "stock"}, -- || Aqui você irá colocar o Comando para os STAFFS poderem alterar o ESTOQUE dos veículos, Exemplo: {acl = "Nome da ACL", cmd = "Comando principal (/conce), scmd = "Sub Comando (/conce stock)}.
 
 	CONF = {
-		{blip = 55, x = 539, y = -1293, z = 16.24, interior = 0, dimension = 0}, -- || Aqui você irá colocar o local que irá ficar o marker para entrar na concessionária, Exemplo: {blip = Número do BLIP, x = Posição X do Mapa, y = Posição Y do Mapa, z = Posição Z do Mapa, interior = Número do Interior (Se não estiver dentro de nenhum interior, o número é 0), dimension = Número da Dimensão (Se não estiver dentro de nenhum interior, o número é 0)}.
-		{blip = 55, x = -1951, y = 300, z = 35.54, interior = 0, dimension = 0},
+		--Conce LS
+		{blip = 55, x = 1935.5721435547, y = -2086.2856445312, z = 13.571837425232, interior = 0, dimension = 0},
+		{blip = 55, x =2132.0014648438, y = -1150.6641845703, z = 24.13459777832, interior = 0, dimension = 0},
+		{blip = 55, x =539.05670166016, y = -1292.9598388672, z = 17.2421875, interior = 0, dimension = 0},
+		--Conce LV
+		{blip = 55, x =2201.451171875, y = 1393.6356201172, z = 10.8203125, interior = 0, dimension = 0},
+		{blip = 55, x =1947.5614013672, y = 2067.8518066406, z = 10.8203125, interior = 0, dimension = 0},
+		-- Conce SF
+
+		{blip = 55, x =-1950.9525146484, y = 299.9753112793, z = 35.46875, interior = 0, dimension = 0},
+
 	},
 
 	GARAGEM = {
-		{blip = 53, x = 1657, y = -1079, z = 24, interior = 0, dimension = 0}, -- || Aqui você irá colocar o local que irá ficar o marker para entrar na concessionária, Exemplo: {blip = Número do BLIP, x = Posição X do Mapa, y = Posição Y do Mapa, z = Posição Z do Mapa, interior = Número do Interior (Se não estiver dentro de nenhum interior, o número é 0), dimension = Número da Dimensão (Se não estiver dentro de nenhum interior, o número é 0)}.
+		{blip = 53, x = 1794.064, y = -1796.169, z = 14.398, interior = 0, dimension = 0}, -- || Aqui você irá colocar o local que irá ficar o marker para entrar na concessionária, Exemplo: {blip = Número do BLIP, x = Posição X do Mapa, y = Posição Y do Mapa, z = Posição Z do Mapa, interior = Número do Interior (Se não estiver dentro de nenhum interior, o número é 0), dimension = Número da Dimensão (Se não estiver dentro de nenhum interior, o número é 0)}.
 		{blip = 53, x = 556.08587646484, y = -1277.4067382813, z = 18.028237609863, interior = 0, dimension = 0}, -- || Aqui você irá colocar o local que irá ficar o marker para entrar na concessionária, Exemplo: {blip = Número do BLIP, x = Posição X do Mapa, y = Posição Y do Mapa, z = Posição Z do Mapa, interior = Número do Interior (Se não estiver dentro de nenhum interior, o número é 0), dimension = Número da Dimensão (Se não estiver dentro de nenhum interior, o número é 0)}.
 		{blip = 53, x = 990.02520751953, y = -916.41986083984, z = 42.8796875, interior = 0, dimension = 0}, -- || Aqui você irá colocar o local que irá ficar o marker para entrar na concessionária, Exemplo: {blip = Número do BLIP, x = Posição X do Mapa, y = Posição Y do Mapa, z = Posição Z do Mapa, interior = Número do Interior (Se não estiver dentro de nenhum interior, o número é 0), dimension = Número da Dimensão (Se não estiver dentro de nenhum interior, o número é 0)}.
 		{blip = 53, x = 2128.5288085938, y = -1135.3513183594, z = 26.398888397217, interior = 0, dimension = 0},
@@ -103,6 +112,6 @@ Config = {
 	-	Site de Referências:
 
 	-   https://wiki.multitheftauto.com/wiki/Radar_Blips  || Site com os nomes de todos BLIPS do MTA.
-	-		https://wiki.multitheftauto.com/wiki/Dimension    || Site explicando como funciona os interiores do MTA.
+	-	https://wiki.multitheftauto.com/wiki/Dimension    || Site explicando como funciona os interiores do MTA.
 	-  	https://wiki.multitheftauto.com/wiki/Interior_IDs || Site com os números e nomes de todos os INTERIORES do MTA.
 --]]

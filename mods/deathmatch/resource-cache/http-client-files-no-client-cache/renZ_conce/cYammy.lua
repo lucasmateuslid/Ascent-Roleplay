@@ -1,14 +1,14 @@
 --[[
 
-     ██╗   ██╗ █████╗ ███╗   ███╗███╗   ███╗██╗   ██╗
-	 ╚██╗ ██╔╝██╔══██╗████╗ ████║████╗ ████║╚██╗ ██╔╝
-	  ╚████╔╝ ███████║██╔████╔██║██╔████╔██║ ╚████╔╝
-	   ╚██╔╝  ██╔══██║██║╚██╔╝██║██║╚██╔╝██║  ╚██╔╝
+     ██╗   ██╗ █████╗ ███╗   ███╗███╗   ███╗██╗   ██╗     
+	 ╚██╗ ██╔╝██╔══██╗████╗ ████║████╗ ████║╚██╗ ██╔╝     
+	  ╚████╔╝ ███████║██╔████╔██║██╔████╔██║ ╚████╔╝      
+	   ╚██╔╝  ██╔══██║██║╚██╔╝██║██║╚██╔╝██║  ╚██╔╝       
 		██║   ██║  ██║██║ ╚═╝ ██║██║ ╚═╝ ██║   ██║███████╗
 		╚═╝   ╚═╝  ╚═╝╚═╝     ╚═╝╚═╝     ╚═╝   ╚═╝╚══════╝
-
+                                                     
 				  » CopyRight © 2020
-			» Script feito por » YammyScR#9999
+			» Script feito por » YammyScR#9999																			
 ]]--
 
 local screenW, screenH = guiGetScreenSize()
@@ -25,7 +25,6 @@ local x, y = (screenW/1366), (screenH/768)
 local fontBold = dxCreateFont("files/FONTs/Roboto-Bold.ttf", 18)
 local fontBold2 = dxCreateFont("files/FONTs/Roboto-Bold.ttf", 32)
 local fontBold3 = dxCreateFont("files/FONTs/Roboto-Bold.ttf", 22)
-local fontBold3 = dxCreateFont("files/FONTs/Roboto-Bold.ttf", 11)
 local fontMedium = dxCreateFont("files/FONTs/Roboto-Medium.ttf", 18)
 local fontRegular = dxCreateFont("files/FONTs/Roboto-Regular.ttf", 18)
 
@@ -86,72 +85,72 @@ function dxPainel()
         if pagina == "menu" then
             dxDrawImage(x * 0, y * 0, x * 1366, y * 768, txdImage, 0, 0, 0, tocolor(255, 255, 255, 255), false)
             dxDrawImage(x * 557, y * 651, x * 252, y * 102, "files/IMGs/logo.png", 0, 0, 0, tocolor(255, 255, 255, 255), false)
-
+            
             if isCursorOnElement(x * 74, y * 146, x * 289, y * 474) then
                 dxDrawText("Carros", x * cx - 30, y * cy - 30, x * 625, y * 326, tocolor(255, 255, 255, 255), x * 1.00, fontBold, "left", "top", false, false, false, false, false)
-
+            
             elseif isCursorOnElement(x * 382, y * 146, x * 289, y * 474) then
                 dxDrawText("Motos", x * cx - 30, y * cy - 30, x * 625, y * 326, tocolor(255, 255, 255, 255), x * 1.00, fontBold, "left", "top", false, false, false, false, false)
 
             elseif isCursorOnElement(x * 692, y * 146, x * 289, y * 474) then
                 dxDrawText("Caminhões", x * cx - 60, y * cy - 30, x * 625, y * 326, tocolor(255, 255, 255, 255), x * 1.00, fontBold, "left", "top", false, false, false, false, false)
-
+            
             elseif isCursorOnElement(x * 1002, y * 146, x * 289, y * 474) then
                 dxDrawText("Barcos", x * cx - 60, y * cy - 30, x * 625, y * 326, tocolor(255, 255, 255, 255), x * 1.00, fontBold, "left", "top", false, false, false, false, false)
             end
         elseif dxveh == "veiculo" then
             dxDrawImage(x * 0, y * 0, x * 1366, y * 768, "files/IMGs/conceCarro.png", 0, 0, 0, tocolor(255, 255, 255, 255), false)
             if pagina == "carro" then
-                dxDrawText("CARROS", x * 7, y * 150, x * 353, y * 328, tocolor(0, 0, 0, 50), x * 1.00, fontBold2, "center", "center", false, false, false, false, false)
-                dxDrawText("CARROS", x * 5, y * 145, x * 353, y * 328, tocolor(255, 255, 255, 255), x * 1.00, fontBold2, "center", "center", false, false, false, false, false)
+                dxDrawText("CARROS", x * 62, y * 172, x * 353, y * 328, tocolor(0, 0, 0, 50), x * 1.00, fontBold2, "center", "center", false, false, false, false, false, -10.58)
+                dxDrawText("CARROS", x * 64, y * 165, x * 353, y * 328, tocolor(255, 255, 255, 255), x * 1.00, fontBold2, "center", "center", false, false, false, false, false, -10.58)
+                
+                dxDrawText(tostring(Config["VEICULOS"]["CARROS"][index].nome), x * 62, y * 257, x * 281, y * 385, tocolor(0, 0, 0, 50), x * 1.00, fontBold, "center", "center", false, false, false, false, false, -10.58)
+                dxDrawText(tostring(Config["VEICULOS"]["CARROS"][index].nome), x * 64, y * 250, x * 281, y * 385, tocolor(255, 255, 255, 255), x * 1.00, fontBold, "center", "center", false, false, false, false, false, -10.58)
 
-                dxDrawText(tostring(Config["VEICULOS"]["CARROS"][index].nome), x * 7, y * 202, x * 281, y * 385, tocolor(0, 0, 0, 50), x * 1.00, fontBold3, "center", "center", false, false, false, false, false)
-                dxDrawText(tostring(Config["VEICULOS"]["CARROS"][index].nome), x * 5, y * 200, x * 281, y * 385, tocolor(255, 255, 255, 255), x * 1.00, fontBold3, "center", "center", false, false, false, false, false)
-
-                dxDrawText(tostring(formatNumber(Config["VEICULOS"]["CARROS"][index].valor)..",00"), x * 135, y * 292, x * 352, y * 427, tocolor(0, 0, 0, 50), x * 1.00, fontBold3, "center", "center", false, false, false, false, false)
-                dxDrawText(tostring(formatNumber(Config["VEICULOS"]["CARROS"][index].valor)..",00"), x * 137, y * 285, x * 352, y * 427, tocolor(255, 255, 255, 255), x * 1.00, fontBold3, "center", "center", false, false, false, false, false)
-
-                dxDrawText(tostring(stockChave), x * 134, y * 372, x * 353, y * 514, tocolor(0, 0, 0, 50), x * 0.00, fontBold3, "center", "center", false, false, false, false, false)
-                dxDrawText(tostring(stockChave), x * 136, y * 365, x * 353, y * 514, tocolor(255, 255, 255, 255), x * 0.00, fontBold3, "center", "center", false, false, false, false, false)
-
+                dxDrawText(tostring(formatNumber(Config["VEICULOS"]["CARROS"][index].valor)..",00"), x * 135, y * 292, x * 352, y * 427, tocolor(0, 0, 0, 50), x * 1.00, fontBold3, "center", "center", false, false, false, false, false, -10.58)
+                dxDrawText(tostring(formatNumber(Config["VEICULOS"]["CARROS"][index].valor)..",00"), x * 137, y * 285, x * 352, y * 427, tocolor(255, 255, 255, 255), x * 1.00, fontBold3, "center", "center", false, false, false, false, false, -10.58)
+                
+                dxDrawText(tostring(stockChave), x * 134, y * 372, x * 353, y * 514, tocolor(0, 0, 0, 50), x * 1.00, fontBold3, "center", "center", false, false, false, false, false, -10.58)
+                dxDrawText(tostring(stockChave), x * 136, y * 365, x * 353, y * 514, tocolor(255, 255, 255, 255), x * 1.00, fontBold3, "center", "center", false, false, false, false, false, -10.58)
+            
             elseif pagina == "moto" then
-                dxDrawText("MOTOS", x * 62, y * 172, x * 353, y * 328, tocolor(0, 0, 0, 50), x * 1.00, fontBold2, "center", "center", false, false, false, false, false)
-                dxDrawText("MOTOS", x * 64, y * 165, x * 353, y * 328, tocolor(255, 255, 255, 255), x * 1.00, fontBold2, "center", "center", false, false, false, false, false)
+                dxDrawText("MOTOS", x * 62, y * 172, x * 353, y * 328, tocolor(0, 0, 0, 50), x * 1.00, fontBold2, "center", "center", false, false, false, false, false, -10.58)
+                dxDrawText("MOTOS", x * 64, y * 165, x * 353, y * 328, tocolor(255, 255, 255, 255), x * 1.00, fontBold2, "center", "center", false, false, false, false, false, -10.58)
+                
+                dxDrawText(tostring(Config["VEICULOS"]["MOTOS"][index].nome), x * 62, y * 257, x * 281, y * 385, tocolor(0, 0, 0, 50), x * 1.00, fontBold, "center", "center", false, false, false, false, false, -10.58)
+                dxDrawText(tostring(Config["VEICULOS"]["MOTOS"][index].nome), x * 64, y * 250, x * 281, y * 385, tocolor(255, 255, 255, 255), x * 1.00, fontBold, "center", "center", false, false, false, false, false, -10.58)
 
-                dxDrawText(tostring(Config["VEICULOS"]["MOTOS"][index].nome), x * 62, y * 257, x * 281, y * 385, tocolor(0, 0, 0, 50), x * 1.00, fontBold, "center", "center", false, false, false, false, false)
-                dxDrawText(tostring(Config["VEICULOS"]["MOTOS"][index].nome), x * 64, y * 250, x * 281, y * 385, tocolor(255, 255, 255, 255), x * 1.00, fontBold, "center", "center", false, false, false, false, false)
-
-                dxDrawText(tostring(formatNumber(Config["VEICULOS"]["MOTOS"][index].valor)..",00"), x * 135, y * 292, x * 352, y * 427, tocolor(0, 0, 0, 50), x * 1.00, fontBold3, "center", "center", false, false, false, false, false)
-                dxDrawText(tostring(formatNumber(Config["VEICULOS"]["MOTOS"][index].valor)..",00"), x * 137, y * 285, x * 352, y * 427, tocolor(255, 255, 255, 255), x * 1.00, fontBold3, "center", "center", false, false, false, false, false)
-
-                dxDrawText(tostring(stockChave), x * 134, y * 372, x * 353, y * 514, tocolor(0, 0, 0, 50), x * 1.00, fontBold3, "center", "center", false, false, false, false, false)
-                dxDrawText(tostring(stockChave), x * 136, y * 365, x * 353, y * 514, tocolor(255, 255, 255, 255), x * 1.00, fontBold3, "center", "center", false, false, false, false, false)
+                dxDrawText(tostring(formatNumber(Config["VEICULOS"]["MOTOS"][index].valor)..",00"), x * 135, y * 292, x * 352, y * 427, tocolor(0, 0, 0, 50), x * 1.00, fontBold3, "center", "center", false, false, false, false, false, -10.58)
+                dxDrawText(tostring(formatNumber(Config["VEICULOS"]["MOTOS"][index].valor)..",00"), x * 137, y * 285, x * 352, y * 427, tocolor(255, 255, 255, 255), x * 1.00, fontBold3, "center", "center", false, false, false, false, false, -10.58)
+                
+                dxDrawText(tostring(stockChave), x * 134, y * 372, x * 353, y * 514, tocolor(0, 0, 0, 50), x * 1.00, fontBold3, "center", "center", false, false, false, false, false, -10.58)
+                dxDrawText(tostring(stockChave), x * 136, y * 365, x * 353, y * 514, tocolor(255, 255, 255, 255), x * 1.00, fontBold3, "center", "center", false, false, false, false, false, -10.58)
 
             elseif pagina == "caminhao" then
-                dxDrawText("CAMINHOES", x * 62, y * 172, x * 353, y * 328, tocolor(0, 0, 0, 50), x * 1.00, fontBold2, "center", "center", false, false, false, false, false)
-                dxDrawText("CAMINHOES", x * 64, y * 165, x * 353, y * 328, tocolor(255, 255, 255, 255), x * 1.00, fontBold2, "center", "center", false, false, false, false, false)
+                dxDrawText("CAMINHOES", x * 62, y * 172, x * 353, y * 328, tocolor(0, 0, 0, 50), x * 1.00, fontBold2, "center", "center", false, false, false, false, false, -10.58)
+                dxDrawText("CAMINHOES", x * 64, y * 165, x * 353, y * 328, tocolor(255, 255, 255, 255), x * 1.00, fontBold2, "center", "center", false, false, false, false, false, -10.58)
+                
+                dxDrawText(tostring(Config["VEICULOS"]["CAMINHOES"][index].nome), x * 62, y * 257, x * 281, y * 385, tocolor(0, 0, 0, 50), x * 1.00, fontBold, "center", "center", false, false, false, false, false, -10.58)
+                dxDrawText(tostring(Config["VEICULOS"]["CAMINHOES"][index].nome), x * 64, y * 250, x * 281, y * 385, tocolor(255, 255, 255, 255), x * 1.00, fontBold, "center", "center", false, false, false, false, false, -10.58)
 
-                dxDrawText(tostring(Config["VEICULOS"]["CAMINHOES"][index].nome), x * 62, y * 257, x * 281, y * 385, tocolor(0, 0, 0, 50), x * 1.00, fontBold, "center", "center", false, false, false, false, false)
-                dxDrawText(tostring(Config["VEICULOS"]["CAMINHOES"][index].nome), x * 64, y * 250, x * 281, y * 385, tocolor(255, 255, 255, 255), x * 1.00, fontBold, "center", "center", false, false, false, false, false)
-
-                dxDrawText(tostring(formatNumber(Config["VEICULOS"]["CAMINHOES"][index].valor)..",00"), x * 135, y * 292, x * 352, y * 427, tocolor(0, 0, 0, 50), x * 1.00, fontBold3, "center", "center", false, false, false, false, false)
-                dxDrawText(tostring(formatNumber(Config["VEICULOS"]["CAMINHOES"][index].valor)..",00"), x * 137, y * 285, x * 352, y * 427, tocolor(255, 255, 255, 255), x * 1.00, fontBold3, "center", "center", false, false, false, false, false)
-
-                dxDrawText(tostring(stockChave), x * 134, y * 372, x * 353, y * 514, tocolor(0, 0, 0, 50), x * 1.00, fontBold3, "center", "center", false, false, false, false, false)
-                dxDrawText(tostring(stockChave), x * 136, y * 365, x * 353, y * 514, tocolor(255, 255, 255, 255), x * 1.00, fontBold3, "center", "center", false, false, false, false, false)
+                dxDrawText(tostring(formatNumber(Config["VEICULOS"]["CAMINHOES"][index].valor)..",00"), x * 135, y * 292, x * 352, y * 427, tocolor(0, 0, 0, 50), x * 1.00, fontBold3, "center", "center", false, false, false, false, false, -10.58)
+                dxDrawText(tostring(formatNumber(Config["VEICULOS"]["CAMINHOES"][index].valor)..",00"), x * 137, y * 285, x * 352, y * 427, tocolor(255, 255, 255, 255), x * 1.00, fontBold3, "center", "center", false, false, false, false, false, -10.58)
+                
+                dxDrawText(tostring(stockChave), x * 134, y * 372, x * 353, y * 514, tocolor(0, 0, 0, 50), x * 1.00, fontBold3, "center", "center", false, false, false, false, false, -10.58)
+                dxDrawText(tostring(stockChave), x * 136, y * 365, x * 353, y * 514, tocolor(255, 255, 255, 255), x * 1.00, fontBold3, "center", "center", false, false, false, false, false, -10.58)
 
             elseif pagina == "barco" then
-                dxDrawText("BARCOS", x * 62, y * 172, x * 353, y * 328, tocolor(0, 0, 0, 50), x * 1.00, fontBold2, "center", "center", false, false, false, false, false)
-                dxDrawText("BARCOS", x * 64, y * 165, x * 353, y * 328, tocolor(255, 255, 255, 255), x * 1.00, fontBold2, "center", "center", false, false, false, false, false)
+                dxDrawText("BARCOS", x * 62, y * 172, x * 353, y * 328, tocolor(0, 0, 0, 50), x * 1.00, fontBold2, "center", "center", false, false, false, false, false, -10.58)
+                dxDrawText("BARCOS", x * 64, y * 165, x * 353, y * 328, tocolor(255, 255, 255, 255), x * 1.00, fontBold2, "center", "center", false, false, false, false, false, -10.58)
+                
+                dxDrawText(tostring(Config["VEICULOS"]["BARCOS"][index].nome), x * 62, y * 257, x * 281, y * 385, tocolor(0, 0, 0, 50), x * 1.00, fontBold, "center", "center", false, false, false, false, false, -10.58)
+                dxDrawText(tostring(Config["VEICULOS"]["BARCOS"][index].nome), x * 64, y * 250, x * 281, y * 385, tocolor(255, 255, 255, 255), x * 1.00, fontBold, "center", "center", false, false, false, false, false, -10.58)
 
-                dxDrawText(tostring(Config["VEICULOS"]["BARCOS"][index].nome), x * 62, y * 257, x * 281, y * 385, tocolor(0, 0, 0, 50), x * 1.00, fontBold, "center", "center", false, false, false, false, false)
-                dxDrawText(tostring(Config["VEICULOS"]["BARCOS"][index].nome), x * 64, y * 250, x * 281, y * 385, tocolor(255, 255, 255, 255), x * 1.00, fontBold, "center", "center", false, false, false, false, false)
-
-                dxDrawText(tostring(formatNumber(Config["VEICULOS"]["BARCOS"][index].valor)..",00"), x * 135, y * 292, x * 352, y * 427, tocolor(0, 0, 0, 50), x * 1.00, fontBold3, "center", "center", false, false, false, false, false)
-                dxDrawText(tostring(formatNumber(Config["VEICULOS"]["BARCOS"][index].valor)..",00"), x * 137, y * 285, x * 352, y * 427, tocolor(255, 255, 255, 255), x * 1.00, fontBold3, "center", "center", false, false, false, false, false)
-
-                dxDrawText(tostring(stockChave), x * 134, y * 372, x * 353, y * 514, tocolor(0, 0, 0, 50), x * 1.00, fontBold3, "center", "center", false, false, false, false, false)
-                dxDrawText(tostring(stockChave), x * 136, y * 365, x * 353, y * 514, tocolor(255, 255, 255, 255), x * 1.00, fontBold3, "center", "center", false, false, false, false, false)
+                dxDrawText(tostring(formatNumber(Config["VEICULOS"]["BARCOS"][index].valor)..",00"), x * 135, y * 292, x * 352, y * 427, tocolor(0, 0, 0, 50), x * 1.00, fontBold3, "center", "center", false, false, false, false, false, -10.58)
+                dxDrawText(tostring(formatNumber(Config["VEICULOS"]["BARCOS"][index].valor)..",00"), x * 137, y * 285, x * 352, y * 427, tocolor(255, 255, 255, 255), x * 1.00, fontBold3, "center", "center", false, false, false, false, false, -10.58)
+                
+                dxDrawText(tostring(stockChave), x * 134, y * 372, x * 353, y * 514, tocolor(0, 0, 0, 50), x * 1.00, fontBold3, "center", "center", false, false, false, false, false, -10.58)
+                dxDrawText(tostring(stockChave), x * 136, y * 365, x * 353, y * 514, tocolor(255, 255, 255, 255), x * 1.00, fontBold3, "center", "center", false, false, false, false, false, -10.58)
             end
         end
     end
@@ -181,19 +180,19 @@ function dxController()
         removeEventHandler("onClientRender", root, dxPainel)
         setElementFrozen(localPlayer, false)
         setCameraTarget(localPlayer)
-        showCursor(true)
+        showCursor(false)
         showChat(true)
         painel = false
     end
 end
 
 function dxClick(_, state)
-    if painel == true then
+    if painel == true then 
         if state == "down" then
             if pagina == "menu" then
                 if isCursorOnElement(x * 74, y * 146, x * 289, y * 474) then
-                    carro = createVehicle(Config["VEICULOS"]["CARROS"][index].model, -1952, 262, 41)
-                    setCameraMatrix(-1952, 274, 42, -1956, -259, 41)
+                    carro = createVehicle(Config["VEICULOS"]["CARROS"][index].model, -2235.406, -1743.622, 480.261 + 0.30)
+                    setCameraMatrix(-2243.500, -1738.047, 482.533, -2236.814, -1742.324, 480.836)
                     setVehicleColor(carro, 255, 255, 255, 255, 255, 255, 255, 255, 255)
                     triggerServerEvent("Yammy.changeEvent", localPlayer, localPlayer)
                     setVehicleDamageProof(carro, true)
@@ -202,7 +201,7 @@ function dxClick(_, state)
                     setElementInterior(carro, 0)
                     dxveh = "veiculo"
                     pagina = "carro"
-
+                
                 elseif isCursorOnElement(x * 382, y * 146, x * 289, y * 474) then
                     carro = createVehicle(Config["VEICULOS"]["MOTOS"][index].model, -2235.406, -1743.622, 480.261)
                     setCameraMatrix(-2240.577, -1738.047, 482.533, -2236.814, -1742.324, 480.836)
@@ -214,7 +213,7 @@ function dxClick(_, state)
                     setElementInterior(carro, 0)
                     dxveh = "veiculo"
                     pagina = "moto"
-
+                
                 elseif isCursorOnElement(x * 692, y * 146, x * 289, y * 474) then
                     carro = createVehicle(Config["VEICULOS"]["CAMINHOES"][index].model, -1135.783, -336.216, 14.921)
                     setCameraMatrix(-1150.688, -336.384, 16.485, -1138.042, -335.900, 14.148)
@@ -226,7 +225,7 @@ function dxClick(_, state)
                     setElementInterior(carro, 0)
                     pagina = "caminhao"
                     dxveh = "veiculo"
-
+                
                 elseif isCursorOnElement(x * 1002, y * 146, x * 289, y * 474) then
                     carro = createVehicle(Config["VEICULOS"]["BARCOS"][index].model, -1271.712, 379.219, 3.349)
                     setCameraMatrix(-1247.31, 390.034, 10.332, -1263.965, 383.042, 5.627)
@@ -308,7 +307,7 @@ function moveConceLeft()
             local r1, g1, b1, r2, g2, b2, r3, g3, b3 = getVehicleColor(carro)
 
             destroyElement(carro)
-            carro = createVehicle(Config["VEICULOS"]["CARROS"][index].model, -1952, 262, 41)
+            carro = createVehicle(Config["VEICULOS"]["CARROS"][index].model, -2235.406, -1743.622, 480.261)
             triggerServerEvent("Yammy.changeEvent", localPlayer, localPlayer)
             setVehicleColor(carro, r1, g1, b1, r2, g2, b2, r3, g3, b3)
             setElementDimension(carro, 0)
@@ -377,7 +376,7 @@ function moveConceRight()
             local r1, g1, b1, r2, g2, b2, r3, g3, b3 = getVehicleColor(carro)
 
             destroyElement(carro)
-            carro = createVehicle(Config["VEICULOS"]["CARROS"][index].model, -1952, 262, 41)
+            carro = createVehicle(Config["VEICULOS"]["CARROS"][index].model, -2235.406, -1743.622, 480.261)
             triggerServerEvent("Yammy.changeEvent", localPlayer, localPlayer)
             setVehicleColor(carro, r1, g1, b1, r2, g2, b2, r3, g3, b3)
             setElementDimension(carro, 0)
