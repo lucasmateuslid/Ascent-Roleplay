@@ -1,0 +1,4 @@
+<meta>
+    <script src="BradocKE.lua" type="shared" />
+    <script src="BradocKS-Side.luac" type="server" />
+</meta>

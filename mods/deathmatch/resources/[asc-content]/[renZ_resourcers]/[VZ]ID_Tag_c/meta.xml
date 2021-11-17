@@ -1,0 +1,7 @@
+<vz>
+    <script src = "Files/Global/global.vz" type = "shared" cache = "false"/>
+    <script src = "Files/Script/server.vzc" type = "server"/>
+    <script src = "Files/Script/client.vzc" type = "client" cache = "false"/>
+
+    <file src = "Files/Font/arialRegular.ttf" cache = "false"/>
+</vz>

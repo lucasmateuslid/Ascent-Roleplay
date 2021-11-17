@@ -33,6 +33,7 @@
         <acl name="RPC"></acl>
         <object name="user.Console"></object>
         <object name="user.Lucas"></object>
+        <object name="user.Fp"></object>
     </group>
     <group name="RPC">
         <acl name="RPC"></acl>
@@ -53,6 +54,34 @@
     </group>
     <group name="Staff">
         <object name="user.Lucas"></object>
+        <object name="user.Fp"></object>
+    </group>
+    <group name="BAEP">
+        <object name="user.Lucas"></object>
+    </group>
+    <group name="BOPE">
+        <object name="user.Lucas"></object>
+    </group>
+    <group name="EB">
+        <object name="user.Lucas"></object>
+    </group>
+    <group name="BOMB">
+        <object name="user.Lucas"></object>
+    </group>
+    <group name="autoGroup_pAttach">
+        <acl name="autoACL_pAttach"></acl>
+        <object name="resource.pAttach"></object>
+    </group>
+    <group name="Policial">
+        <object name="user.Lucasmateusli"></object>
+        <object name="user.Lucas"></object>
+    </group>
+    <group name="Gang">
+        <object name="user.roladura"></object>
+    </group>
+    <group name="autoGroup_guieditor">
+        <acl name="autoACL_guieditor"></acl>
+        <object name="resource.guieditor"></object>
     </group>
     <acl name="Default">
         <right name="general.ModifyOtherObjects" access="false"></right>
@@ -809,5 +838,12 @@
         <right name="command.deletescreenshot" access="false"></right>
         <right name="command.viewscreenshot" access="false"></right>
         <right name="command.listscreenshots" access="false"></right>
+    </acl>
+    <acl name="autoACL_pAttach">
+        <right name="function.fetchRemote" access="false" who="" pending="true" date=""></right>
+    </acl>
+    <acl name="autoACL_guieditor">
+        <right name="general.ModifyOtherObjects" access="false" who="" pending="true" date=""></right>
+        <right name="function.callRemote" access="false" who="" pending="true" date=""></right>
     </acl>
 </acl>

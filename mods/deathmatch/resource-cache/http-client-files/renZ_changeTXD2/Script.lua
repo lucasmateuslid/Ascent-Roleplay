@@ -5,5 +5,7 @@ txd = engineLoadTXD("51metal.txd")
 engineImportTXD(txd, 3117 )
 txd = engineLoadTXD("cj_office.txd")
 engineImportTXD(txd, 2165 )
+txd = engineLoadTXD("vgsehseing1.txd")
+engineImportTXD(txd, 8558 )
 end
 addEventHandler( "onClientResourceStart", resourceRoot, AndrixxClient )

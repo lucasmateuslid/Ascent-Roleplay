@@ -1,0 +1,11 @@
+<meta>
+<oop>true</oop>
+<script src="Config.lua" type="shared"/>
+<script src="Neto_S.lua" type="server"/>
+<script src="Neto_C.lua" type="client" cache="false"/>
+--Arquivos
+<file src="files/tex_replace.fx" />
+<file src="files/texturas/renZ_baep/tra_baep.png" />
+<file src="files/texturas/renZ_pmsp/tra_pmsp.png" />
+<min_mta_version server="1.5.4-9.11413"/>
+</meta>

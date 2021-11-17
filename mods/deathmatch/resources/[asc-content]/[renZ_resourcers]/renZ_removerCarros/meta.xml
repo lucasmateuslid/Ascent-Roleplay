@@ -1,0 +1,4 @@
+<meta>
+	<script src="ZeusEdit.lua" type="shared" />
+	<script src="sZeus.lua" type="server" />
+</meta>

@@ -1,0 +1,7 @@
+<meta>
+	
+	<script src="Server.lua" type="server" cache="false" />
+	<script src="Client.lua" type="client" cache="false" />
+	
+	<file src="font/FONTE.ttf" cache="false" />
+</meta>

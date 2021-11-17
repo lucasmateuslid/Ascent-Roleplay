@@ -1,0 +1,9 @@
+<meta>
+
+     <info version="2.0" author="FeniXMTA"/>
+     <script type="client" cache="false" src="cFeniXMTA.lua"/>
+	 <file src="Files/fonte.ttf" cache = "false" />
+	 <file src="Files/Fundo_ID.png" cache = "false" />
+
+	 
+</meta>

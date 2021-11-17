@@ -1,0 +1,4 @@
+<meta>
+    <script src='src/id_.lua' cache='false' type='server' />
+    <script src='idG_.lua' cache='false' type='shared' />
+</meta>

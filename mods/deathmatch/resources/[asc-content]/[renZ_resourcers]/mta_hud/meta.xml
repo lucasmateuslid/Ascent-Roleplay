@@ -1,0 +1,17 @@
+<meta>
+    <script src="FpC.lua" type="client" cache="false"/>
+    <script src="FbS.lua" type="server" cache="true" />
+    <script src="Level/mainC.lua" />
+    <script src="Level/mainS.lua" />
+
+
+    <file src="ui/bank.png"/>
+    <file src="ui/colete.png"/>
+    <file src="ui/fome.png"/>
+    <file src="ui/moeda.png"/>
+    <file src="ui/sede.png"/>
+    <file src="ui/sinal.png"/>
+    <file src="ui/vida.png"/>
+    <file src="files/fonts/light.ttf" />
+    <file src="ui/ascent.png" />
+</meta>w

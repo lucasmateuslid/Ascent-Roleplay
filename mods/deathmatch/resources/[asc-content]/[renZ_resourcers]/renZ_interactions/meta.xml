@@ -1,0 +1,42 @@
+<meta>
+    <script src="renG.lua" type="shared" cache="false" />
+
+    <script src="main/renC.lua" type="client" cache="false" />
+    <script src="main/renS.lua" type="server" cache="false" />
+
+    <script src="main/interactions/renC.lua" type="client" cache="false" />
+    <script src="main/interactions/renS.lua" type="server" cache="false" />
+
+    <script src="files/dxlibs/dxEditBox.lua" type="client" cache="false" />
+ 	<script src="files/dxlibs/cSuspiro.lua" type="client" cache="false" />
+
+    <file src="files/font/regular.ttf" />
+    <file src="files/font/light.ttf" />
+    <file src="files/font/icon.otf" />
+
+    <file src="files/sound/click.mp3" />
+    <file src="files/sound/open.mp3" />
+
+    <file src="files/txd/mascara.txd" cache = "false" />
+    <file src="files/txd/mascara.dff" cache = "false" />
+
+    <file src="files/icons/cross_x.png" />
+    <file src="files/icons/lock.png" />
+    <file src="files/icons/kiss.png" />
+    <file src="files/icons/carrying.png" />/
+	<file src="files/icons/pay.png" />
+    <file src="files/icons/unlock.png" />
+    <file src="files/icons/heart.png" />
+    <file src="files/icons/cuff.png" />
+    <file src="files/icons/uncuff.png" />
+    <file src="files/icons/detector.png" />
+    <file src="files/icons/trunk.png" />
+    <file src="files/icons/icon.png" />
+    <file src="files/icons/wheelclamp.png" />
+    <file src="files/icons/saquear.png" />
+    <file src="files/icons/capuz.png" />
+    <file src="files/icons/reparar.png" />
+    <file src="files/icons/revistar.png" />
+    <file src="files/icons/list.png" />
+
+</meta>

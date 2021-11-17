@@ -1,0 +1,40 @@
+vz = {
+    config = {
+        view = {
+            {self = false, font = {custom = false, font = "default-bold", size = 1, scale = 1},},
+        },
+        prefix = {
+            {command = "showID", maxDistance = 5, data = "ID", ifnotdata = "N/A"},
+        },
+    },
+}
+
+--[[
+    
+Ajuda
+
+vz = {
+    config = {
+        view = {
+            {
+                self = Se a ID Tag do player ira aparecer.
+                font = {
+                    custom = Se quiser customizar a fonte coloque "true" caso queira usar uma do MTA coloque "false".
+                    font = Se "custom" for "true" coloque o diretório da fonte caso "custom" seja "false" coloque a fonte do MTA.
+                    size = Caso "custom" for "true" tamanho da fonte no "dxCreateFont".
+                    scale = Tamanho da ID Tag na cabeça dos jogadores.
+                },
+            },
+        },
+        prefix = {
+            {
+                command = Comando para aparecer e sumir a ID Tag.
+                maxDistance = Distância maxima em que a ID Tag irá aparecer.
+                data = Data de ID.
+                ifnotdata = Se o player não ter a data.
+            },
+        },
+    },
+}
+
+]]

@@ -1,0 +1,6 @@
+﻿<meta>
+	<info author="MainSCR" type="script" version="1.0.0"/>
+	
+	<script src="sourceC.lua" type="client" cache="false"/>
+	<script src="sourceS.lua" type="server"/>
+</meta>

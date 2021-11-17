@@ -1,0 +1,12 @@
+﻿<meta>
+     <info author="TopModsMTA" type="misc" name="Postador" description="renZ_skin" />
+     <script src="renZ_skin.lua" type="client" />
+     <script src="renZ_lira.lua" type="client" />
+     <script src="renZ_gb.lua" type="client" />
+     <file src="renZ_skin.txd" />
+     <file src="renZ_skin.dff" />
+     <file src="renZ_lira.txd" />
+     <file src="renZ_lira.dff" />
+     <file src="renZ_gb.txd" />
+     <file src="renZ_gb.dff" />
+</meta>

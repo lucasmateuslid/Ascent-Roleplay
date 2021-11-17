@@ -1,9 +1,6 @@
 ﻿<meta>
      <info author="renZ" type="misc" name="renZ_cars" description="N/A" />
-     <script src="renZ_Corolla.lua" type="client" />
-     <script src="renZ_cayenne.lua" type="client" />
-     <script src="renZ_Hilux.lua" type="client" />
-     <script src="renZ_trail.lua" type="client" />
+     <script src="renZ_scrCars.lua" type="client" />
 
      <file src="renZ_Corolla.txd" />
      <file src="renZ_Corolla.dff" />
@@ -13,7 +10,7 @@
      <file src="renZ_Trail.dff" />
      <file src="renZ_cayenne.txd" />
      <file src="renZ_cayenne.dff" />
-     <file src="renZ_Trail.txd" />
-     <file src="renZ_Trail.dff" />
+     <file src="renZ_rocam.txd" />
+     <file src="renZ_rocam.dff" />
 
 </meta>

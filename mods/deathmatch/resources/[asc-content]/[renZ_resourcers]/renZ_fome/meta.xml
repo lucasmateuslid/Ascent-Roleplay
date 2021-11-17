@@ -1,0 +1,11 @@
+<meta>
+    <script src="_c.lua" cache="false" type="client" />
+    <script src="_s.lua" cache="false" type="server" />
+	<file src="Arquivos/Agua.png" />
+	<file src="Arquivos/Lanche.png" />
+	<file src="Arquivos/Outros.png" />
+	<file src="Arquivos/Refrigerante.png" />
+	<file src="Arquivos/Suco.png" />
+	<file src="Arquivos/Coracao.png" />
+	<file src="Arquivos/Chave_de_Fenda.png" />
+</meta>

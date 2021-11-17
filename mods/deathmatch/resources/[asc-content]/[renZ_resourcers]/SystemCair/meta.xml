@@ -1,0 +1,10 @@
+<meta>
+	    <file src="font/fonte.ttf" />	
+	    <file src="images/hp.png" />
+	    <script src="idplayer/sVazern.lua" type="server"  cache="false" />
+		<script src="config/settingS.lua" type="server" />
+		<script src="config/settingC.lua" type="client" cache="false" />
+		<file src="shaders/old_film.fx" type="client" cache="false" />
+		<script src="sVazern.lua" type="server" />
+		<script src="cVazern.lua" type="client"  cache="false" />
+</meta>

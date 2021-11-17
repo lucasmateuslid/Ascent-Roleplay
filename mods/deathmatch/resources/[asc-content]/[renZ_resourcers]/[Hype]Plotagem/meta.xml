@@ -1,0 +1,37 @@
+<meta>
+	<info type="misc" name="fully tunable evo x" author="abdl" description="fully tunable include paintjobs" version="1.0" />
+	
+	This Script Is Compiled And Cant Be Modified USE IT OR LEAVE IT and Credit Goes To 
+	Abdl ======= Took Me More Than 1 Year To Make It 
+	
+	FILES 
+	
+	 <file src="ByAbdl/1.txd" />
+	 <file src="ByAbdl/2.dff" />
+	 <file src="ByAbdl/3.dff" />
+	 <file src="ByAbdl/4.dff" />
+	 <file src="ByAbdl/5.dff" />
+	 <file src="ByAbdl/6.dff" />
+	 <file src="ByAbdl/7.dff" />
+	 <file src="ByAbdl/8.dff" />
+	 <file src="ByAbdl/9.dff" />
+	 <file src="ByAbdl/10.dff" />
+	 <file src="ByAbdl/11.dff" />
+	 <file src="ByAbdl/12.dff" />
+	 <file src="ByAbdl/13.dff" />
+	 <file src="ByAbdl/14.dff" />
+	 <file src="ByAbdl/15.dff" />
+	 <file src="ByAbdl/16.dff" />
+	 
+	 PAINTS
+	 
+	 <file src="ByAbdl/17.png" />
+	 <file src="ByAbdl/18.png" />
+	 <file src="ByAbdl/19.png" />
+	 <file src="ByAbdl/20.png" />	 
+
+	 Main Script
+	 
+	 <script type="client" src="evox.lua" />
+	 <file src="ByAbdl/ScriptByAbdl.fx" />
+</meta>
