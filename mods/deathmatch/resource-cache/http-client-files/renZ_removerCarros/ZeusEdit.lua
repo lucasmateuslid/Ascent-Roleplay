@@ -2,7 +2,7 @@
 --=========== MINUTOS PARA RESETAR OS CARROS ===========--
 --======================================================--
 
-Minutos = 120 -- Coloque quantos minutos para deletar os carros, não coloque 1 MINUTO para evitar BUG!.
+Minutos = 1440 -- Coloque quantos minutos para deletar os carros, não coloque 1 MINUTO para evitar BUG!.
 
 --======================================================--
 --====================== MENSAGENS =====================--

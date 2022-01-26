@@ -1,0 +1,5 @@
+addEvent("playAirrideSound", true)
+addEventHandler("playAirrideSound", root, function()
+	local vX, vY, vZ = getElementPosition(source)
+	playSound3D("files/sounds/airride.mp3", vX, vY, vZ)
+end)
