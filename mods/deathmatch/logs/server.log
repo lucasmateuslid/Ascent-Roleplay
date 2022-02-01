@@ -3888,3 +3888,174 @@
 [2022-01-25 18:23:23] renZ_carX restarted successfully
 [2022-01-25 18:24:19] CHAT: TCP|VPR.Djonga: #000000âœ˜í µí³£í µí³’í µí³Ÿ -  VAPOR | Djonga nÎ± voz #000000 â¸¸
 [2022-01-25 18:24:19] QUIT: TCP|VPR.Djonga left the game [Quit]
+==================================================================
+= Multi Theft Auto: San Andreas v1.5.9
+==================================================================
+= Server name      : Renans Server
+= Server IP address: auto
+= Server port      : 22003
+= 
+= Log file         : .. 1.5/Server/mods/deathmatch/logs/server.log
+= Maximum players  : 50
+= HTTP port        : 22005
+= Voice Chat       : Disabled
+= Bandwidth saving : Medium
+==================================================================
+[2022-01-26 15:06:14] Resource 'guieditor' requests some acl rights. Use the command 'aclrequest list guieditor'
+[2022-01-26 15:06:16] Resource 'pAttach' requests some acl rights. Use the command 'aclrequest list pAttach'
+[2022-01-26 15:06:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/camisa.padrao/13.png'
+[2022-01-26 15:06:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/camisa.padrao/14.png'
+[2022-01-26 15:06:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/1.png'
+[2022-01-26 15:06:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/2.png'
+[2022-01-26 15:06:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/3.png'
+[2022-01-26 15:06:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/4.png'
+[2022-01-26 15:06:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/5.png'
+[2022-01-26 15:06:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/6.png'
+[2022-01-26 15:06:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/7.png'
+[2022-01-26 15:06:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/pe.chinelo/1.png'
+[2022-01-26 15:06:26] Resources: 253 loaded, 0 failed
+[2022-01-26 15:06:26] Starting resources...
+[2022-01-26 15:06:26] Server minclientversion is now 1.5.9-9.21048.0
+[2022-01-26 15:06:26] Gamemode 'play' started.
+[2022-01-26 15:06:26] Authorized serial account protection is enabled for the ACL group(s): `Admin`  See http://mtasa.com/authserial
+[2022-01-26 15:06:26] WARNING: <owner_email_address> not set
+[2022-01-26 15:06:26] Server started and is ready to accept connections!
+[2022-01-26 15:06:26] To stop the server, type 'shutdown' or press Ctrl-C
+[2022-01-26 15:06:26] Type 'help' for a list of commands.
+[2022-01-26 15:06:26] Querying MTA master server... success! (Auto detected IP:187.19.247.26)
+==================================================================
+= Multi Theft Auto: San Andreas v1.5.9
+==================================================================
+= Server name      : Renans Server
+= Server IP address: auto
+= Server port      : 22003
+= 
+= Log file         : .. 1.5/Server/mods/deathmatch/logs/server.log
+= Maximum players  : 50
+= HTTP port        : 22005
+= Voice Chat       : Disabled
+= Bandwidth saving : Medium
+==================================================================
+[2022-01-26 15:18:00] Resource 'guieditor' requests some acl rights. Use the command 'aclrequest list guieditor'
+[2022-01-26 15:18:00] Resource 'pAttach' requests some acl rights. Use the command 'aclrequest list pAttach'
+[2022-01-26 15:18:01] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/camisa.padrao/13.png'
+[2022-01-26 15:18:01] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/camisa.padrao/14.png'
+[2022-01-26 15:18:01] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/1.png'
+[2022-01-26 15:18:01] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/2.png'
+[2022-01-26 15:18:01] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/3.png'
+[2022-01-26 15:18:01] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/4.png'
+[2022-01-26 15:18:01] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/5.png'
+[2022-01-26 15:18:01] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/6.png'
+[2022-01-26 15:18:01] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/7.png'
+[2022-01-26 15:18:01] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/pe.chinelo/1.png'
+[2022-01-26 15:18:02] Resources: 253 loaded, 0 failed
+[2022-01-26 15:18:02] ERROR: Could not bind the server on interface '' and port '22003'!
+[2022-01-26 15:18:02] Server stopped!
+[2022-01-26 15:18:02] Stopping resources...
+[2022-01-26 15:18:02] Closing SQLite3 database
+[2022-01-26 15:19:35] CONNECT: TCP|VPR.Djonga connected (IP: 192.168.1.7  Serial: 57AC3496D00DC498B3DAF40CF91806F3  Version: 1.5.9-9.21125.0)
+[2022-01-26 15:19:35] JOIN: TCP|VPR.Djonga joined the game (IP: 192.168.1.7)
+[2022-01-26 15:19:45] LOGIN: (Everyone, Admin, Console, Staff, BAEP, BOPE, EB, BOMB, Policial) TCP|VPR.Djonga successfully logged in as 'Lucas' (IP: 192.168.1.7  Serial: 57AC3496D00DC498B3DAF40CF91806F3)
+[2022-01-26 15:19:51] Starting renZ_Tunning
+[2022-01-26 15:19:51] ERROR: [asc-content]\[renZ_resourcers]\renZ_Tunning\sourceS.lua:6: exports: Call to non-running server resource (a_infobox) [string "?"]
+[2022-01-26 15:19:51] startResource: Resource 'renZ_Tunning' started
+[2022-01-26 15:19:51] ADMIN: Resource 'renZ_Tunning' started by TCP|VPR.Djonga(Lucas)
+[2022-01-26 15:20:46] WARNING: renZ_Commands/server_S.lua(Line 214) [Server] setVehicleTurnVelocity is deprecated and may not work in future versions. Please replace with setElementAngularVelocity before Tuesday.
+[2022-01-26 15:20:46] Some files in 'renZ_Commands' use deprecated functions.
+[2022-01-26 15:20:46] Use the 'upgrade' command to perform a basic upgrade of resources.
+[2022-01-26 15:20:46] Starting renZ_Commands
+[2022-01-26 15:20:46] startResource: Resource 'renZ_Commands' started
+[2022-01-26 15:20:46] ADMIN: Resource 'renZ_Commands' started by TCP|VPR.Djonga(Lucas)
+[2022-01-26 15:20:54] ERROR: [asc-content]\[renZ_resourcers]\renZ_Commands\server_S.lua:71: exports: Call to non-running server resource (infobox) [string "?"]
+[2022-01-26 15:21:02] ADMIN: TCP|VPR.Djonga has slapped TCP|VPR.Djonga (20 HP)
+[2022-01-26 15:21:03] ADMIN: TCP|VPR.Djonga has slapped TCP|VPR.Djonga (20 HP)
+[2022-01-26 15:21:03] ADMIN: TCP|VPR.Djonga has slapped TCP|VPR.Djonga (20 HP)
+[2022-01-26 15:21:03] ADMIN: TCP|VPR.Djonga has slapped TCP|VPR.Djonga (20 HP)
+[2022-01-26 15:21:03] ADMIN: TCP|VPR.Djonga has slapped TCP|VPR.Djonga (20 HP)
+[2022-01-26 15:21:44] ERROR: [asc-content]\[renZ_resourcers]\renZ_Commands\server_S.lua:71: exports: Call to non-running server resource (infobox) [string "?"]
+[2022-01-26 15:21:56] stop: Requested by TCP|VPR.Djonga(Lucas)
+[2022-01-26 15:21:56] Stopping freeroam
+[2022-01-26 15:23:00] QUIT: TCP|VPR.Djonga left the game [Quit]
+[2022-01-26 15:23:08] Server stopped!
+[2022-01-26 15:23:08] Stopping resources........................
+[2022-01-26 15:23:08] Closing SQLite3 database
+==================================================================
+= Multi Theft Auto: San Andreas v1.5.9
+==================================================================
+= Server name      : Renans Server
+= Server IP address: auto
+= Server port      : 22003
+= 
+= Log file         : .. 1.5/Server/mods/deathmatch/logs/server.log
+= Maximum players  : 50
+= HTTP port        : 22005
+= Voice Chat       : Disabled
+= Bandwidth saving : Medium
+==================================================================
+[2022-01-28 15:02:56] Compacting accounts database 'internal.db' ...
+[2022-01-28 15:03:08] Resource 'guieditor' requests some acl rights. Use the command 'aclrequest list guieditor'
+[2022-01-28 15:03:11] Resource 'pAttach' requests some acl rights. Use the command 'aclrequest list pAttach'
+[2022-01-28 15:03:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/camisa.padrao/13.png'
+[2022-01-28 15:03:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/camisa.padrao/14.png'
+[2022-01-28 15:03:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/1.png'
+[2022-01-28 15:03:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/2.png'
+[2022-01-28 15:03:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/3.png'
+[2022-01-28 15:03:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/4.png'
+[2022-01-28 15:03:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/5.png'
+[2022-01-28 15:03:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/6.png'
+[2022-01-28 15:03:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/7.png'
+[2022-01-28 15:03:22] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/pe.chinelo/1.png'
+[2022-01-28 15:03:28] Resources: 252 loaded, 0 failed
+[2022-01-28 15:03:28] Compacting database 'registry.db' ...
+[2022-01-28 15:03:29] Starting resources...
+[2022-01-28 15:03:29] Server minclientversion is now 1.5.9-9.21048.0
+[2022-01-28 15:03:29] Gamemode 'play' started.
+[2022-01-28 15:03:29] Authorized serial account protection is enabled for the ACL group(s): `Admin`  See http://mtasa.com/authserial
+[2022-01-28 15:03:29] WARNING: <owner_email_address> not set
+[2022-01-28 15:03:29] Server started and is ready to accept connections!
+[2022-01-28 15:03:29] To stop the server, type 'shutdown' or press Ctrl-C
+[2022-01-28 15:03:29] Type 'help' for a list of commands.
+[2022-01-28 15:03:29] Querying MTA master server... success! (Auto detected IP:187.19.246.218)
+[2022-01-28 15:04:54] Server stopped!
+[2022-01-28 15:04:54] Stopping resources.......................
+[2022-01-28 15:04:55] Closing SQLite3 database
+==================================================================
+= Multi Theft Auto: San Andreas v1.5.9
+==================================================================
+= Server name      : Renans Server
+= Server IP address: auto
+= Server port      : 22003
+= 
+= Log file         : .. 1.5/Server/mods/deathmatch/logs/server.log
+= Maximum players  : 50
+= HTTP port        : 22005
+= Voice Chat       : Disabled
+= Bandwidth saving : Medium
+==================================================================
+[2022-02-01 12:16:11] Compacting accounts database 'internal.db' ...
+[2022-02-01 12:16:21] Resource 'guieditor' requests some acl rights. Use the command 'aclrequest list guieditor'
+[2022-02-01 12:16:23] Resource 'pAttach' requests some acl rights. Use the command 'aclrequest list pAttach'
+[2022-02-01 12:16:30] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/camisa.padrao/13.png'
+[2022-02-01 12:16:30] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/camisa.padrao/14.png'
+[2022-02-01 12:16:30] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/1.png'
+[2022-02-01 12:16:30] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/2.png'
+[2022-02-01 12:16:30] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/3.png'
+[2022-02-01 12:16:30] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/4.png'
+[2022-02-01 12:16:30] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/5.png'
+[2022-02-01 12:16:30] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/6.png'
+[2022-02-01 12:16:30] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/bone.padrao/7.png'
+[2022-02-01 12:16:30] WARNING: Ignoring duplicate client file in resource 'sqh_characters': 'assets/textures/male/pe.chinelo/1.png'
+[2022-02-01 12:16:34] Resources: 252 loaded, 0 failed
+[2022-02-01 12:16:34] Compacting database 'registry.db' ...
+[2022-02-01 12:16:34] Starting resources...
+[2022-02-01 12:16:34] Server minclientversion is now 1.5.9-9.21048.0
+[2022-02-01 12:16:34] Gamemode 'play' started.
+[2022-02-01 12:16:34] Authorized serial account protection is enabled for the ACL group(s): `Admin`  See http://mtasa.com/authserial
+[2022-02-01 12:16:34] WARNING: <owner_email_address> not set
+[2022-02-01 12:16:34] Server started and is ready to accept connections!
+[2022-02-01 12:16:34] To stop the server, type 'shutdown' or press Ctrl-C
+[2022-02-01 12:16:34] Type 'help' for a list of commands.
+[2022-02-01 12:16:34] Querying MTA master server... success! (Auto detected IP:187.19.244.98)
+[2022-02-01 12:24:33] Server stopped!
+[2022-02-01 12:24:33] Stopping resources.......................
+[2022-02-01 12:24:33] Closing SQLite3 database
